@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T21:48:29Z",
+  "checkedAt": "2026-11-30T11:47:17Z",
   "status": "partial",
   "items": 6,
   "classifierStatus": "available",
@@ -69,7 +69,7 @@
     {
       "source": "https://wmich.edu/news/2026/11?page=1",
       "status": "ok",
-      "links": 2
+      "links": 4
     },
     {
       "source": "https://wmich.edu/news/2026/10?page=1",
@@ -87,14 +87,14 @@
       "links": 15
     }
   ],
-  "inventory": 213,
-  "deferred": 111,
+  "inventory": 215,
+  "deferred": 126,
   "pendingClassification": 0,
   "pendingRetrieval": 3,
   "unreviewed": 0,
   "attempted": 80,
-  "parsed": 77,
-  "articleFailures": 2,
+  "parsed": 71,
+  "articleFailures": 0,
   "feedSha256": "a55378b3a08d694381429d06c58f78d0895805d274c8cf68cc391e17c473294d",
   "socialCoverage": "not_connected: no authorized account access"
 }
