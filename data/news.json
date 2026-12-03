@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentUpdatedAt": "2026-11-17T10:48:45Z",
+  "contentUpdatedAt": "2026-12-03T10:19:37Z",
   "items": [
     {
       "id": "e6dd2a6dc09c87c0ed6fada9",
@@ -11,6 +11,24 @@
       "source": "WMU College of Engineering and Applied Sciences",
       "eventStartsAt": "2026-12-08T13:00:00Z",
       "expiresAt": "2026-12-08T13:00:00Z"
+    },
+    {
+      "id": "109f35cb7e0cb2fdfa7e2223",
+      "title": "Co-op connections: mechanical engineering student drives a path to success",
+      "url": "https://wmich.edu/engineer/news/2026/12/joseph-musookho-kagumba-co-op-kimberly-clark",
+      "publishedDate": "2026-12-02",
+      "summary": "KALAMAZOO, Mich.—Experience-Driven learning is one of the pillars of a student's journey at Western Michigan University. From internships to on-the-job training, any opportunity to step foot into a professional environment is a step into the future.",
+      "source": "WMU College of Engineering and Applied Sciences",
+      "expiresAt": "2027-05-31T00:00:00Z"
+    },
+    {
+      "id": "4bafb14de5c53ea5812900ca",
+      "title": "Fall 2026 graduates prepare for Dec. 8 Senior Engineering Design Conference",
+      "url": "https://wmich.edu/engineer/news/2026/12/fall-2026-senior-engineering-design",
+      "publishedDate": "2026-12-02",
+      "summary": "Department of Mechanical and Aerospace Engineering",
+      "source": "WMU College of Engineering and Applied Sciences",
+      "expiresAt": "2027-05-31T00:00:00Z"
     },
     {
       "id": "0d669560d3452f841086d1b4",
