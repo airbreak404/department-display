@@ -1,17 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentUpdatedAt": "2026-12-03T10:19:37Z",
+  "contentUpdatedAt": "2026-12-08T20:32:54Z",
   "items": [
-    {
-      "id": "e6dd2a6dc09c87c0ed6fada9",
-      "title": "Senior Engineering Design Conference",
-      "url": "https://wmich.edu/engineer/events/senior-engineering-design",
-      "publishedDate": null,
-      "summary": "The Senior Engineering Design Conference at Western Michigan University’s College of Engineering and Applied Sciences showcases the work of students from all disciplines. It is an opportunity for students to share fresh perspectives and develop new systems in collaboration with industry partners.",
-      "source": "WMU College of Engineering and Applied Sciences",
-      "eventStartsAt": "2026-12-08T13:00:00Z",
-      "expiresAt": "2026-12-08T13:00:00Z"
-    },
     {
       "id": "109f35cb7e0cb2fdfa7e2223",
       "title": "Co-op connections: mechanical engineering student drives a path to success",
