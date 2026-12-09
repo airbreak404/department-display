@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T20:32:54Z",
+  "checkedAt": "2026-12-09T15:00:28Z",
   "status": "partial",
   "items": 7,
   "classifierStatus": "available",
@@ -19,7 +19,7 @@
     {
       "source": "https://wmich.edu/engineer",
       "status": "ok",
-      "links": 10
+      "links": 9
     },
     {
       "source": "https://wmich.edu/engineer/events",
@@ -93,13 +93,13 @@
     }
   ],
   "inventory": 249,
-  "deferred": 150,
+  "deferred": 147,
   "pendingClassification": 0,
   "pendingRetrieval": 4,
   "unreviewed": 0,
   "attempted": 80,
-  "parsed": 73,
-  "articleFailures": 0,
+  "parsed": 76,
+  "articleFailures": 1,
   "feedSha256": "4146524987e5a5c24a85de1cfbbf69fe772464481b0e76a4546a6d0b3d9f9ad0",
   "socialCoverage": "not_connected: no authorized account access"
 }
