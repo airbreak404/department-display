@@ -2070,20 +2070,40 @@
         "reason": "The article focuses on WMU's College of Aviation and an Aviation Flight Science student, which is separate from the Mechanical and Aerospace Engineering department."
       },
       "expiresAt": "2027-05-16T00:00:00Z"
+    },
+    "74fe7aed6f8d9b7bc0300a1d": {
+      "hash": "256088160eb413910f1a3fffca8d87a4d4e959e2c915f574b96a9ecc70cdb003",
+      "decision": {
+        "id": "74fe7aed6f8d9b7bc0300a1d",
+        "relevant": false,
+        "reason": "No engineering affiliation or student opportunity evidence in source",
+        "method": "rules-4"
+      },
+      "expiresAt": "2027-06-07T00:00:00Z"
+    },
+    "508b4839c529e7265cf37aa4": {
+      "hash": "38f183e730594f79085daae77467b9d829488a0e16ec0bd6d61db02fa0555be8",
+      "decision": {
+        "id": "508b4839c529e7265cf37aa4",
+        "relevant": false,
+        "reason": "No engineering affiliation or student opportunity evidence in source",
+        "method": "rules-4"
+      },
+      "expiresAt": "2027-06-07T00:00:00Z"
     }
   },
   "inventory": {
     "https://wmich.edu/alumni/news/2026/06/kyle-keiser-bmb-award": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/alumni/news/2026/10/alum-ali-yoder-greatest-resource": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -2114,16 +2134,16 @@
       "outcome": "skipped"
     },
     "https://wmich.edu/arts-sciences/news/2026/09/cas-magazine-abel-cnn": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/arts-sciences/news/2026/09/cas-magazine-artemis": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -2162,72 +2182,72 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/arts-sciences/news/2026/09/cas-magazine-hollander-housing": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/arts-sciences/news/2026/09/cas-magazine-howe-aipg": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/arts-sciences/news/2026/09/cas-magazine-kuersten-mac-award": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/arts-sciences/news/2026/09/cas-magazine-marseille-cultivate-269": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/arts-sciences/news/2026/09/cas-magazine-medieval-collection": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/arts-sciences/news/2026/09/cas-magazine-multimedia-lab": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/arts-sciences/news/2026/09/cas-magazine-poets-laureate": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/arts-sciences/news/2026/09/cas-magazine-shigella-research": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/arts-sciences/news/2026/10/atkins-kalamazoo-canadiana-fest": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -2274,8 +2294,8 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/aviation/news/2026/09/bailey": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -2330,16 +2350,16 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/aviation/news/2026/11/shapiro": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/aviation/news/2026/12/florea": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -2474,48 +2494,48 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/business/news/2026/11/business-14-accounting-career-ryan-lynde": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/business/news/2026/11/business-data-decisions-blake-hoppe": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/business/news/2026/11/financial-advisor-business-bronco-adysen-straw": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/business/news/2026/11/holiday-trends-2026": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/business/news/2026/11/marketing-opportunities-manahel-abdulrab": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/business/news/2026/11/next-generation-category-management": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -2540,6 +2560,14 @@
     "https://wmich.edu/business/news/2026/11/wmu-haworth-communication-studio": {
       "lastAttempt": "2026-12-08T20:32:54Z",
       "retryAfter": "2026-12-09T02:32:54Z",
+      "failures": 0,
+      "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
+      "extractionVersion": "extract-2",
+      "outcome": "rejected"
+    },
+    "https://wmich.edu/business/news/2026/12/first-year-next-level-leaders-2026": {
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -2746,8 +2774,8 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/education/news/2026/12/wmu-department-educational-leadership-accepted-university-council": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -2778,24 +2806,24 @@
       "outcome": "skipped"
     },
     "https://wmich.edu/engineer/events/senior-engineering-design": {
-      "lastAttempt": "2026-12-09T15:00:28Z",
-      "retryAfter": "2026-12-09T19:00:28Z",
-      "failures": 2,
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T16:53:09Z",
+      "failures": 3,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "skipped"
     },
     "https://wmich.edu/engineer/news/2026/06/ecocar-innovation-challenge-gm": {
-      "lastAttempt": "2026-12-08T20:32:54Z",
-      "retryAfter": "2026-12-09T20:32:54Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-11T08:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "approved"
     },
     "https://wmich.edu/engineer/news/2026/06/kristina-lemmer-hallquist-endowed-professor": {
-      "lastAttempt": "2026-12-08T20:32:54Z",
-      "retryAfter": "2026-12-09T20:32:54Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-11T08:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -2858,8 +2886,8 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/engineer/news/2026/11/sunseeker-summer-2026": {
-      "lastAttempt": "2026-12-08T20:32:54Z",
-      "retryAfter": "2026-12-09T20:32:54Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-11T08:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -2994,16 +3022,16 @@
       "outcome": "skipped"
     },
     "https://wmich.edu/hhs/news/2026/07/chhs50": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/hhs/news/2026/07/hasty": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3018,8 +3046,8 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/hhs/news/2026/08/wmu-bronson-school-nursing-welcomes-brad-phillips-director": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3034,8 +3062,8 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/hhs/news/2026/09/ihs-phd-alumnus-leads-jama-article-on-25-year-health-legacy-911": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3138,24 +3166,24 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/international/news/2026/07/english-center-ichikawa": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/international/news/2026/07/mida-alsharmani-international-development": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/international/news/2026/08/aerospace-alumni-arshad": {
-      "lastAttempt": "2026-12-08T20:32:54Z",
-      "retryAfter": "2026-12-09T20:32:54Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-11T08:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3202,8 +3230,8 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/library/news/2026/07/julie-hayward-retirement": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3234,8 +3262,8 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/magazine/news/2026/06/alumna-trustee-kelly-burris-profile": {
-      "lastAttempt": "2026-12-08T20:32:54Z",
-      "retryAfter": "2026-12-09T20:32:54Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-11T08:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3442,8 +3470,8 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/magazine/news/2026/12/why-i-give-bahman-hoveida": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3490,16 +3518,16 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/news/2026/09/fall-2026-emerging-scholar-award-evan-kutzler": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/2026/09/gilmore-theatre-complex-upgrades": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3554,64 +3582,64 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/06/jazz-program-2026-downbeat-national-awards": {
-      "lastAttempt": "2026-12-07T11:42:38Z",
-      "retryAfter": "2026-12-08T19:42:38Z",
-      "failures": 5,
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-13T00:53:09Z",
+      "failures": 6,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "skipped"
     },
     "https://wmich.edu/news/news/2026/06/make-wish-wmu-nursing-student-tuition-support": {
-      "lastAttempt": "2026-12-07T11:42:38Z",
-      "retryAfter": "2026-12-08T19:42:38Z",
-      "failures": 5,
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-13T00:53:09Z",
+      "failures": 6,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "skipped"
     },
     "https://wmich.edu/news/news/2026/06/nearly-1000-degrees-earned-wmu-prepares-celebrate-june-27-granduation": {
-      "lastAttempt": "2026-12-07T11:42:38Z",
-      "retryAfter": "2026-12-07T17:42:38Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/06/west-michigan-aviation-academy-college-aviation-launch-pilot-pathway": {
-      "lastAttempt": "2026-12-07T11:42:38Z",
-      "retryAfter": "2026-12-08T03:42:38Z",
-      "failures": 4,
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-11T16:53:09Z",
+      "failures": 5,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "skipped"
     },
     "https://wmich.edu/news/news/2026/06/western-michigan-university-board-trustees-meets-thursday-june-25-2026": {
-      "lastAttempt": "2026-12-07T11:42:38Z",
-      "retryAfter": "2026-12-07T17:42:38Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/06/wmu-board-extends-president-kavalhuna-8-years-signaling-enduring-commitment": {
-      "lastAttempt": "2026-12-07T11:42:38Z",
-      "retryAfter": "2026-12-07T17:42:38Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/07/valley-oaks-residence-hall-ribbon-cutting-celebration": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/07/wmu-female-aviators-top-10-finish-air-race-classic-2026": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3658,96 +3686,96 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/aiden-lambert-multimedia-arts-technology-internship-rock-roll-hall-fame": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/bronco-pride-homecoming-2026": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/broncos-lead-internship-detroit-youth-baseball-nya-dials": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/broncos-lead-internship-kalamazoo-city-sustainability-year-2": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/campus-operations-update-amid-boil-water-advisory": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/detroit-lions-writer-tim-twentyman-western-michigan-university-alum": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/fall-2026-career-fairs": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/fall-awards-celebration-preview": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/fall-welcome-broncos-move-2026": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/gilmore-theatre-complex-upgrades": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/kalamazoo-boil-water-advisory-includes-wmu-campus": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/09/make-difference-annual-award-2026-recipients-recognized": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3762,8 +3790,8 @@
       "outcome": "failed"
     },
     "https://wmich.edu/news/news/2026/09/wmu-board-meets-sept-10": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3786,32 +3814,32 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/10/cybersecurity-summit-2026-beyond-firewall": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/10/fish-research-evolutionary-theory-devin-bloom": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/10/new-vice-president-advancement-alexander-jones": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/10/trustees-meet-formal-session-thursday-oct-29": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3826,8 +3854,8 @@
       "outcome": "skipped"
     },
     "https://wmich.edu/news/news/2026/10/wmu-aaup-renew-first-generation-student-scholarship-partnership": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3842,8 +3870,8 @@
       "outcome": "failed"
     },
     "https://wmich.edu/news/news/2026/10/wmu-grand-rapids-community-college-bronco-bound-guarantee": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3898,56 +3926,64 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/11/well-being-okanagan-charter-recommitment-2026": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/11/winter-closure-information-2026-27": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/11/wmu-kalamazoo-county-asylum-lake-preserve-agreement-approved": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/12/campus-winter-recess-hours-2026-2027": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/12/western-celebrates-2026-graduates-conferring-more-1200-degrees": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
+      "failures": 0,
+      "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
+      "extractionVersion": "extract-2",
+      "outcome": "rejected"
+    },
+    "https://wmich.edu/news/news/2026/12/wmu-board-trustees-meeting-dec-10-preview": {
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/news/news/2026/12/wmu-public-safety-reaccreditation-assessment-teaminvites-public-comment-2026": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/precollege/news/2026/07/gulcsummercamps": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -3962,8 +3998,8 @@
       "outcome": "skipped"
     },
     "https://wmich.edu/precollege/news/2026/11/pccthankyou": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -4002,8 +4038,8 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/study-abroad/news/2026/07/student-athlete-benson": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
@@ -4042,24 +4078,24 @@
       "outcome": "rejected"
     },
     "https://wmich.edu/study-abroad/news/2026/11/eric-archer": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/theatre/news/2026/07/wmu-alumna-aniya-thompson-off-broadway-debut-heathers": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
       "outcome": "rejected"
     },
     "https://wmich.edu/theatre/news/2026/10/kinky-boots": {
-      "lastAttempt": "2026-12-08T03:36:42Z",
-      "retryAfter": "2026-12-08T09:36:42Z",
+      "lastAttempt": "2026-12-10T08:53:09Z",
+      "retryAfter": "2026-12-10T14:53:09Z",
       "failures": 0,
       "policy": "285d80f1479ff8912106cba46427f6437a87a93c8599a9c169f5804fefb5c6a5",
       "extractionVersion": "extract-2",
