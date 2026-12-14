@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T08:41:16Z",
+  "checkedAt": "2026-12-14T05:08:52Z",
   "status": "partial",
   "items": 6,
   "classifierStatus": "available",
@@ -93,13 +93,13 @@
     }
   ],
   "inventory": 252,
-  "deferred": 148,
+  "deferred": 146,
   "pendingClassification": 0,
   "pendingRetrieval": 4,
   "unreviewed": 0,
   "attempted": 80,
-  "parsed": 68,
-  "articleFailures": 0,
+  "parsed": 69,
+  "articleFailures": 2,
   "feedSha256": "fe31fb861d3b9813d574b096fae923460b576de48af6abe13a472e0208117d02",
   "socialCoverage": "not_connected: no authorized account access"
 }
