@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentUpdatedAt": "2026-12-17T23:40:03Z",
+  "contentUpdatedAt": "2026-12-19T08:01:17Z",
   "items": [
     {
       "id": "e697ab9017d60dce55fbe395",
@@ -55,15 +55,6 @@
       "summary": "“So much of where my professional career is today started at Western Michigan University,” Burris says.",
       "source": "WMU News",
       "expiresAt": "2026-12-23T00:00:00Z"
-    },
-    {
-      "id": "fa838a4d58474f221dcbde47",
-      "title": "Western set to compete with top U.S. universities in the EcoCAR Innovation Challenge",
-      "url": "https://wmich.edu/engineer/news/2026/06/ecocar-innovation-challenge-gm",
-      "publishedDate": "2026-06-22",
-      "summary": "KALAMAZOO, Mich.—Western Michigan University is taking the wheel as one of only 20 universities nationwide selected for the highly competitive EcoCAR Innovation Challenge.",
-      "source": "WMU College of Engineering and Applied Sciences",
-      "expiresAt": "2026-12-19T00:00:00Z"
     }
   ]
 }
