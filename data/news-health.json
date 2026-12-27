@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T08:57:20Z",
-  "status": "degraded",
+  "checkedAt": "2026-12-27T18:55:30Z",
+  "status": "partial",
   "items": 5,
   "classifierStatus": "available",
   "automaticRules": "rules-4",
@@ -98,13 +98,13 @@
     }
   ],
   "inventory": 266,
-  "deferred": 152,
+  "deferred": 127,
   "pendingClassification": 0,
   "pendingRetrieval": 4,
   "unreviewed": 0,
-  "attempted": 55,
-  "parsed": 53,
-  "articleFailures": 0,
+  "attempted": 80,
+  "parsed": 75,
+  "articleFailures": 1,
   "feedSha256": "2e49a2608a74634d470e2755a09bf5f14d0157579537fe96723fbac6ad861bca",
   "socialCoverage": "not_connected: no authorized account access"
 }
