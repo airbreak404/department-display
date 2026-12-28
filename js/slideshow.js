@@ -365,8 +365,6 @@ class SlideshowEngine {
       </div>
     `).join('');
 
-    const tagsHtml = (slide.tags || []).map(t => `<span class="tag-pill">${t}</span>`).join('');
-
     return `
       <div class="slide-inner">
         <div class="badge-pill animate-in">${slide.badge}</div>
@@ -401,9 +399,6 @@ class SlideshowEngine {
                 <span class="sponsors-label">SPONSORED BY:</span>
                 ${sponsorsHtml}
               </div>` : ''}
-              <div class="lab-tags-row animate-in delay-5">
-                ${tagsHtml}
-              </div>
             </div>
           </div>
         </div>
@@ -537,7 +532,7 @@ class SlideshowEngine {
             <div>
               <h1 class="slide-heading animate-in delay-1" style="text-align: left; margin-bottom: 8px;">${slide.title}</h1>
               <p class="hero-subtitle animate-in delay-2" style="text-align: left; margin-bottom: 12px; font-size: 25.5px;">${slide.description}</p>
-              ${statsHtml ? `<div class="countdown-stats-strip animate-in delay-2">${statsHtml}</div>` : ''}
+              ${statsHtml ? `<div class="countdown-stats-strip cd-stats-${(slide.stats || []).length} animate-in delay-2">${statsHtml}</div>` : ''}
               <div class="countdown-timer-box animate-in delay-3" id="countdownTimerContainer">
                 <div class="countdown-block">
                   <div class="countdown-digits" id="cdDays">--</div>
@@ -634,7 +629,7 @@ class SlideshowEngine {
     return `
       <div class="slide-inner">
         <div class="badge-pill animate-in">${slide.badge}</div>
-        <div class="wayfinding-grid${slide.qrUrl ? '' : ' wayfinding-solo'}">
+        <div class="wayfinding-grid${slide.qrUrl ? '' : ' wayfinding-solo'}${roomsHtml ? '' : ' wayfinding-contacts'}">
           <div class="wayfinding-left-panel">
             <div>
               <h1 class="slide-heading animate-in delay-1" style="text-align: left; margin-bottom: 10px;">${slide.title}</h1>
@@ -646,7 +641,7 @@ class SlideshowEngine {
               ${contactsHtml ? `<div class="quick-contacts-grid animate-in delay-2">${contactsHtml}</div>` : ''}
             </div>
             ${roomsHtml ? `
-            <div>
+            <div class="wayfinding-rooms">
               <div class="rso-highlights-title" style="margin-bottom: 8px;">DEPARTMENT FACILITIES & RESEARCH LABS</div>
               <div class="room-chips-row animate-in delay-3">
                 ${roomsHtml}
@@ -803,8 +798,16 @@ class SlideshowEngine {
       const diff = target - now;
 
       if (diff <= 0) {
-        const dEl = document.getElementById('cdDays');
-        if (dEl) dEl.textContent = '00';
+        // The event has passed: a row of zeroed digits reads as broken, so say when it was held.
+        const box = document.getElementById('countdownTimerContainer');
+        if (box && !box.classList.contains('countdown-past')) {
+          const held = new Date(target).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+          box.classList.add('countdown-past');
+          box.innerHTML = '<div class="countdown-past-note">' +
+            '<span class="countdown-past-kicker">Most recent conference</span>' +
+            '<span class="countdown-past-date">' + this.escapeHtml(held) + '</span>' +
+            '<span class="countdown-past-next">Next conference date to be announced</span></div>';
+        }
         return;
       }
 

@@ -1979,3 +1979,86 @@ body.idle-cursor * {
 .news-count-2 { grid-template-rows: repeat(2, minmax(0, 1fr)); }
 .news-count-2 h2 { font-size: 46px; -webkit-line-clamp: 3; }
 .news-count-2 p { font-size: 30px; -webkit-line-clamp: 3; }
+
+/* ---- Layout corrections: keep every slide inside the viewport ---- */
+
+/* The split grids sized their single row to content, so tall panels ran under the footer. */
+.lab-split-layout,
+.countdown-split,
+.wayfinding-grid {
+  height: auto;
+  grid-template-rows: minmax(0, 1fr);
+}
+.lab-split-layout { grid-template-columns: 1fr 1fr; }
+.lab-details-panel,
+.countdown-left-panel {
+  min-height: 0;
+  overflow: hidden;
+}
+.lab-highlights-list li { line-height: 1.3; }
+.lab-stats-strip:last-child,
+.lab-sponsors-bar:last-child { margin-bottom: 0; }
+
+/* Countdown slide */
+.countdown-stats-strip.cd-stats-4 { grid-template-columns: repeat(4, 1fr); }
+.countdown-timer-box.countdown-past {
+  display: block;
+  background: rgba(83, 46, 31, 0.45);
+  border: 2px solid var(--wmu-gold);
+  border-radius: 14px;
+  padding: 22px 28px;
+}
+.countdown-past-note { display: flex; flex-direction: column; gap: 6px; }
+.countdown-past-kicker {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--wmu-sand);
+}
+.countdown-past-date {
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--wmu-gold);
+}
+.countdown-past-next { font-size: 24px; font-weight: 600; color: #FFFFFF; }
+
+/* Directory slides: fill the panel instead of leaving a void */
+.wayfinding-rooms { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.wayfinding-solo .room-label { font-size: 28px; }
+.wayfinding-solo .room-number { font-size: 32px; }
+.wayfinding-contacts .wayfinding-left-panel > div:first-child {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.wayfinding-contacts .quick-contacts-grid {
+  flex: 1;
+  grid-auto-rows: 1fr;
+  gap: 16px;
+  margin-bottom: 0;
+}
+.wayfinding-contacts .qc-chip { justify-content: center; gap: 8px; padding: 20px 26px; border-left: 4px solid var(--wmu-gold); }
+.wayfinding-contacts .qc-dept { font-size: 30px; }
+.wayfinding-contacts .qc-meta { font-size: 26px; font-family: var(--font-mono); }
+.wayfinding-contacts .lab-director-name { font-size: 36px; }
+.wayfinding-contacts .lab-director-title { font-size: 23px; }
+.qr-panel .qr-box { width: 300px; height: 300px; }
+.qr-panel .qr-feature-item { font-size: 21px; }
+
+/* A lone last notice bullet spans the row rather than leaving an empty cell. */
+.ann-count-1 .announcement-bullets-list li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.overview-info-card { gap: 12px; }
+
+/* Lab slides: capability rows share the free height instead of leaving a gap above the stats. */
+.lab-details-panel > div:first-child { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.lab-highlights-container { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.lab-highlights-list { flex: 1; }
+.lab-highlights-list li { flex: 1; align-items: center; max-height: 84px; }
+.lab-highlights-list li .hl-bullet { align-self: center; }
+
+.qr-panel .text-xl { font-size: 26px; }
+.qr-panel .text-base { font-size: 20px; }
+.overview-summary { line-height: 1.45; }
