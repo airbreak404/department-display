@@ -1,0 +1,317 @@
+/*
+ * Signage layer. Loaded after style.css.
+ *
+ * University palette and typeface only: gold #F1C500, brown #532E1F, white,
+ * and the neutrals #B4AEA7 / #8B7F79, set in Montserrat. Content sits
+ * directly on the brown field and is grouped by rules and spacing, the way
+ * the news slide already works, instead of by boxes inside boxes.
+ */
+
+:root {
+  --font-mono: var(--font-primary);
+  --field: #532E1F;
+  --ink: #FFFFFF;
+  --quiet: #B4AEA7;
+  --rule: #8B7F79;
+  --gold: #F1C500;
+}
+
+html,
+body {
+  background: #000 !important;
+}
+
+.kiosk-root {
+  background: var(--field) !important;
+}
+
+/* ---- Strip decoration everywhere ---- */
+
+.kiosk-root *,
+.kiosk-root *::before,
+.kiosk-root *::after {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  border-radius: 0 !important;
+  font-family: var(--font-primary) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Zero specificity, so any class rule below can put a rule or fill back. */
+:where(.slide-inner:not(.news-inner)) :where(*:not(img, .qr-box, .qr-box *)) {
+  background: none !important;
+  border: 0 !important;
+}
+
+/* Content appears with the slide; nothing slides in piece by piece. */
+.slide.active .animate-in {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.badge-pill,
+.announcement-badge,
+.overview-college-tag,
+.weather-icon,
+.hud-divider {
+  display: none !important;
+}
+
+/* ---- Header and footer ---- */
+
+.hud-header,
+.hud-footer {
+  background: #000 !important;
+  border: 0 !important;
+}
+
+.hud-dept-info { margin-left: 28px; }
+.hud-college-label { color: var(--quiet) !important; font-weight: 500 !important; font-size: 19px !important; }
+.hud-dept-title { color: var(--ink) !important; font-weight: 700 !important; }
+
+.weather-badge {
+  background: none !important;
+  border: 0 !important;
+  padding: 0 !important;
+}
+.weather-text { display: flex; align-items: baseline; gap: 12px; flex-direction: row !important; }
+.weather-temp { color: var(--ink) !important; font-size: 26px !important; font-weight: 700 !important; }
+.weather-desc { color: var(--quiet) !important; font-size: 20px !important; font-weight: 500 !important; }
+
+/* The status marker only matters to someone at the keyboard. */
+.kiosk-status-pill { display: none !important; }
+.kiosk-status-pill:has(.status-dot.paused) {
+  display: flex !important;
+  background: none !important;
+  border: 0 !important;
+  color: var(--gold) !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+}
+.status-dot { display: none !important; }
+
+.hud-footer,
+.hud-footer span { color: var(--quiet) !important; font-size: 20px !important; font-weight: 500 !important; }
+.footer-right { gap: 18px !important; }
+.footer-clock-time { color: var(--ink) !important; }
+.progress-meta { justify-content: flex-end !important; }
+.progress-track { background: #2B1810 !important; height: 4px !important; }
+.progress-bar-fill { background: var(--gold) !important; }
+
+/* ---- Slide frame and headings ---- */
+
+.slide-inner { padding: 44px 64px 40px !important; }
+
+.rso-title,
+.slide-heading,
+.overview-title,
+.lab-title-text {
+  color: var(--ink) !important;
+  font-size: 62px !important;
+  font-weight: 800 !important;
+  line-height: 1.08 !important;
+}
+
+.rso-subtitle,
+.overview-location,
+.hero-subtitle,
+.announcement-contact,
+.lab-director-loc,
+.overview-photo-caption,
+.rso-card-subtitle {
+  color: var(--quiet) !important;
+  font-weight: 500 !important;
+}
+
+.rso-header-block { margin-bottom: 22px !important; }
+.rso-subtitle { font-size: 24px !important; margin-top: 6px; }
+
+/* ---- Photographs ---- */
+
+.rso-photo-meta,
+.lab-photo-overlay {
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0) 100%) !important;
+  color: var(--ink) !important;
+}
+.rso-photo-meta-row,
+.lab-photo-overlay span { color: var(--ink) !important; font-size: 21px !important; font-weight: 600 !important; }
+.lab-photo-overlay .text-sand { color: var(--quiet) !important; font-weight: 500 !important; }
+.overview-photo-caption { padding: 12px 0 0 !important; font-size: 21px !important; }
+
+/* ---- Text panels: no box, just type on the field ---- */
+
+.rso-card,
+.lab-details-panel,
+.overview-info-card,
+.countdown-left-panel,
+.wayfinding-left-panel,
+.announcement-card,
+.qr-panel {
+  padding: 0 !important;
+}
+
+.rso-card-header { padding-bottom: 14px !important; margin-bottom: 14px !important; border-bottom: 2px solid var(--rule) !important; }
+.rso-card-subtitle { font-size: 22px !important; }
+.rso-card-name { color: var(--ink) !important; }
+.rso-card-logo { background: #FFFFFF !important; }
+.rso-card-desc,
+.overview-summary,
+.announcement-desc { color: var(--ink) !important; font-weight: 400 !important; }
+
+/* Figures: a gold number with its label beneath, marked by one gold rule. */
+.overview-metric-chip,
+.rso-stat-chip,
+.cd-stat-chip,
+.countdown-block {
+  text-align: left !important;
+  padding: 2px 0 2px 18px !important;
+  border-left: 4px solid var(--gold) !important;
+}
+.om-val,
+.rso-stat-val,
+.cd-stat-val,
+.countdown-digits { color: var(--gold) !important; font-weight: 800 !important; }
+.om-lbl,
+.rso-stat-lbl,
+.cd-stat-lbl,
+.countdown-label { color: var(--ink) !important; font-weight: 500 !important; font-size: 20px !important; }
+.overview-metrics-strip,
+.rso-stats-strip,
+.lab-stats-strip,
+.countdown-stats-strip { gap: 28px !important; }
+
+/* Lists: rows divided by a rule. */
+.rso-highlights-box { padding: 0 !important; margin-top: 18px !important; }
+.rso-highlights-list li,
+.lab-highlights-list li,
+.announcement-bullets-list li,
+.qr-feature-item,
+.cd-hl-card,
+.room-chip,
+.program-chip,
+.qc-chip {
+  padding: 14px 0 !important;
+  border-top: 2px solid var(--rule) !important;
+  color: var(--ink) !important;
+}
+.rso-highlights-list,
+.lab-highlights-list,
+.announcement-bullets-list,
+.qr-features-list { gap: 0 !important; padding: 0 !important; }
+.rso-highlights-list,
+.overview-programs-grid,
+.announcement-bullets-list,
+.room-chips-row,
+.quick-contacts-grid { column-gap: 40px !important; row-gap: 0 !important; }
+.lab-highlights-list li { max-height: none !important; font-size: 23px !important; }
+.rso-highlights-list li { font-size: 22px !important; }
+
+.program-chip-name { color: var(--ink) !important; font-weight: 700 !important; }
+.program-chip-note { color: var(--quiet) !important; font-weight: 500 !important; font-size: 19px !important; }
+
+.overview-facilities-bar { padding: 14px 0 0 !important; margin-top: 0 !important; border-top: 2px solid var(--rule) !important; gap: 4px 28px !important; }
+.overview-tag-item { color: var(--quiet) !important; font-weight: 500 !important; font-size: 20px !important; }
+
+/* People */
+.lab-director-box { padding: 0 !important; margin: 10px 0 18px !important; }
+.lab-director-name { color: var(--gold) !important; font-weight: 700 !important; }
+.lab-director-title { color: var(--ink) !important; font-weight: 500 !important; }
+.lab-director-loc { font-size: 20px !important; }
+
+.lab-sponsors-bar { padding: 14px 0 0 !important; border-top: 2px solid var(--rule) !important; gap: 4px 22px !important; }
+.sponsors-label { color: var(--quiet) !important; font-weight: 500 !important; font-size: 19px !important; flex-basis: 100%; }
+.sponsor-tag { padding: 0 !important; color: var(--ink) !important; font-weight: 600 !important; font-size: 19px !important; }
+
+/* Notices */
+.announcement-title { color: var(--ink) !important; }
+.announcement-highlight-pill { padding: 0 !important; color: var(--gold) !important; font-weight: 700 !important; margin: 6px 0 14px !important; }
+.announcement-bullets-list li { font-size: 25px !important; }
+
+/* Senior design */
+.cd-hl-badge { color: var(--gold) !important; font-weight: 700 !important; }
+.cd-hl-text { color: var(--ink) !important; }
+.cd-cta-banner { padding: 16px 0 0 !important; border-top: 2px solid var(--rule) !important; }
+.cd-cta-loc { color: var(--ink) !important; }
+.cd-cta-action { color: var(--quiet) !important; font-weight: 500 !important; }
+.countdown-timer-box.countdown-past { padding: 2px 0 2px 22px !important; border-left: 6px solid var(--gold) !important; }
+.countdown-past-kicker { color: var(--quiet) !important; font-weight: 500 !important; font-size: 22px !important; }
+.countdown-past-next { color: var(--ink) !important; font-weight: 500 !important; }
+
+/* Directory */
+.qc-dept { color: var(--ink) !important; font-weight: 700 !important; }
+.qc-meta { color: var(--gold) !important; font-weight: 600 !important; }
+.room-label { color: var(--ink) !important; font-weight: 600 !important; }
+.room-number { color: var(--gold) !important; font-weight: 700 !important; }
+.wayfinding-contacts .qc-chip { padding: 22px 0 !important; justify-content: flex-start !important; }
+.qr-panel { align-items: flex-start !important; text-align: left !important; justify-content: flex-start !important; gap: 6px; padding-left: 40px !important; border-left: 2px solid var(--rule) !important; }
+.qr-box { background: #FFFFFF !important; border: 0 !important; padding: 14px !important; margin-bottom: 18px !important; }
+.qr-panel .text-gold { color: var(--ink) !important; }
+.qr-panel .text-sand { color: var(--quiet) !important; }
+.qr-features-list { max-width: none !important; margin-top: 18px !important; }
+
+/* ---- Hallway type sizes: with the boxes gone there is room to read from a distance ---- */
+
+.overview-info-card { gap: 26px !important; justify-content: space-between !important; }
+.overview-location { font-size: 24px !important; }
+.overview-summary { font-size: 30px !important; line-height: 1.4 !important; }
+.om-val { font-size: 52px !important; }
+.om-lbl { font-size: 21px !important; }
+.program-chip-name { font-size: 28px !important; }
+.program-chip-note { font-size: 22px !important; }
+.overview-tag-item { font-size: 22px !important; }
+
+.rso-card-desc { font-size: 29px !important; line-height: 1.4 !important; }
+.rso-stat-val { font-size: 52px !important; }
+.rso-stat-lbl { font-size: 22px !important; }
+.rso-highlights-list { grid-template-columns: 1fr !important; }
+.rso-highlights-list li { font-size: 26px !important; padding: 13px 0 !important; }
+
+.lab-highlights-list li { font-size: 25px !important; }
+.cd-stat-val { font-size: 44px !important; }
+.cd-stat-lbl { font-size: 21px !important; }
+.lab-director-name { font-size: 36px !important; }
+.lab-director-title { font-size: 23px !important; }
+
+.hero-subtitle { font-size: 27px !important; }
+.cd-hl-badge { font-size: 23px !important; }
+.cd-hl-text { font-size: 23px !important; }
+.cd-cta-loc { font-size: 25px !important; }
+.cd-cta-action { font-size: 22px !important; }
+
+/* ---- Notices: one notice per slide, read as a headline and a short list ---- */
+
+.slide-inner:has(.announcements-grid) > .slide-heading {
+  font-size: 26px !important;
+  font-weight: 500 !important;
+  color: var(--quiet) !important;
+  margin-bottom: 6px !important;
+}
+.announcement-title { font-size: 62px !important; font-weight: 800 !important; line-height: 1.08 !important; }
+.announcement-contact { font-size: 24px !important; margin: 8px 0 14px !important; }
+.announcement-desc { font-size: 30px !important; line-height: 1.4 !important; max-width: 1500px; }
+.announcement-highlight-pill { font-size: 27px !important; margin: 14px 0 20px !important; }
+.ann-count-1 .announcement-bullets-list { display: flex !important; flex-direction: column !important; justify-content: flex-start !important; }
+.ann-count-1 .announcement-bullets-list li { font-size: 29px !important; padding: 18px 0 !important; flex: none !important; }
+
+/* ---- Directory ---- */
+
+.wayfinding-contacts .quick-contacts-grid { flex: none !important; grid-template-columns: 1fr !important; grid-auto-rows: auto !important; margin-top: 20px !important; }
+.wayfinding-contacts .qc-chip { flex-direction: row !important; justify-content: space-between !important; align-items: baseline !important; gap: 24px !important; padding: 22px 0 !important; }
+.wayfinding-contacts .qc-dept { font-size: 30px !important; }
+.wayfinding-contacts .qc-meta { font-size: 28px !important; white-space: nowrap; }
+.qr-panel .text-xl { font-size: 30px !important; font-weight: 700 !important; }
+.qr-panel .text-base { font-size: 23px !important; }
+.qr-panel .qr-feature-item { font-size: 24px !important; }
+.wayfinding-solo .room-chip { padding: 20px 0 !important; }
+
+/* The team's category already appears under the slide title. */
+.rso-count-1 .rso-card-subtitle { display: none !important; }
+
+.progress-track { background: #3A2A22 !important; }
+.ann-count-1 .announcement-bullets-list li { font-size: 34px !important; padding: 22px 0 !important; }
+.announcement-desc { font-size: 32px !important; }

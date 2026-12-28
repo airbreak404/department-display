@@ -13,22 +13,18 @@
   
   <link rel="icon" type="image/svg+xml" href="images/wmu-brandmark-official.svg">
   
-  <!-- Preconnect & Google Fonts: Montserrat & JetBrains Mono -->
+  <!-- Montserrat is the University's preferred typeface -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&display=swap" rel="stylesheet">
   
   <!-- Core Stylesheets -->
   <link rel="stylesheet" href="css/typography.css?v=20260922v1">
   <link rel="stylesheet" href="css/animations.css?v=20260922v1">
-  <link rel="stylesheet" href="css/style.css?v=20261227v1">
+  <link rel="stylesheet" href="css/style.css?v=20261228v1">
+  <link rel="stylesheet" href="css/signage.css?v=20261228v1">
 </head>
 <body>
-  <!-- Ambient Graphic Canvas Layer -->
-  <div class="ambient-grid"></div>
-  <div class="ambient-orb orb-1"></div>
-  <div class="ambient-orb orb-2"></div>
-
   <!-- Kiosk Root Display -->
   <div class="kiosk-root">
     
@@ -38,7 +34,7 @@
         <img src="images/wmu-logo-official-dark.svg" alt="Western Michigan University" class="wmu-logo-img">
         <div class="hud-divider"></div>
         <div class="hud-dept-info">
-          <span class="hud-college-label">College of Engineering &amp; Applied Sciences</span>
+          <span class="hud-college-label">College of Engineering and Applied Sciences</span>
           <span class="hud-dept-title">Mechanical &amp; Aerospace Engineering</span>
         </div>
       </div>
@@ -46,7 +42,7 @@
       <div class="hud-right">
         <!-- Live Kalamazoo Weather Widget -->
         <div class="weather-badge" id="weatherWidget" title="Live Weather at Parkview Campus">
-          <span class="weather-icon" id="weatherIcon">🌤️</span>
+          <span class="weather-icon" id="weatherIcon"></span>
           <div class="weather-text">
             <span class="weather-temp" id="weatherTemp">--°F</span>
             <span class="weather-desc" id="weatherDesc">Kalamazoo, MI</span>
@@ -56,7 +52,7 @@
         <!-- Kiosk Status Pill -->
         <div class="kiosk-status-pill" title="Press SPACE to pause/resume, F for fullscreen">
           <div class="status-dot" id="statusDot"></div>
-          <span id="statusText">LIVE</span>
+          <span id="statusText"></span>
         </div>
       </div>
     </header>
@@ -69,15 +65,13 @@
     <!-- Bottom HUD Footer -->
     <footer class="hud-footer">
       <div class="footer-left">
-        <span class="text-gold font-bold" style="letter-spacing: 1px;">PARKVIEW CAMPUS</span>
-        <span>• Elson S. Floyd Hall • Room F-234</span>
+        <span>Elson S. Floyd Hall, Parkview Campus</span>
       </div>
 
       <!-- Golden Progress Bar & Slide Counter -->
       <div class="progress-container">
         <div class="progress-meta">
-          <span>DISPLAY CYCLE</span>
-          <span id="progressCounter">DISPLAY CYCLE</span>
+          <span id="progressCounter"></span>
         </div>
         <div class="progress-track">
           <div class="progress-bar-fill" id="progressBarFill"></div>
@@ -87,7 +81,6 @@
       <!-- Live Clock -->
       <div class="footer-right">
         <span class="footer-clock-time" id="clockTime">--:--:-- --</span>
-        <span>•</span>
         <span class="footer-clock-date" id="clockDate">--------</span>
       </div>
     </footer>
@@ -95,12 +88,12 @@
   </div>
 
   <!-- Client-side Logic & Data -->
-  <script src="data/fallback.js?v=20260922v1"></script>
+  <script src="data/fallback.js?v=20261228v1"></script>
   <script src="js/vendor/qrcodegen.js?v=2511bc17"></script>
   <script src="js/news.js?v=20261021v1"></script>
-  <script src="js/weather.js?v=20260922v1"></script>
-  <script src="js/slideshow.js?v=20261227v1"></script>
-  <script src="js/controls.js?v=20260922v1"></script>
+  <script src="js/weather.js?v=20261228v1"></script>
+  <script src="js/slideshow.js?v=20261228v1"></script>
+  <script src="js/controls.js?v=20261228v1"></script>
   <script src="js/app.js?v=20261021v1"></script>
 </body>
 </html>
