@@ -74,6 +74,9 @@ def excerpt(value, limit=300):
         prefix = value[:match.end()]
         if re.search(r"\b(?:Dr|Mr|Mrs|Ms|Prof|St|Mich|[A-Z])\.$", prefix) or re.search(r"(?:\b[A-Z]\.){2,}$", prefix):
             continue
+        # "Dec. 19" and "8 a.m. to noon" continue the sentence; a new one starts with a capital or a quote.
+        if re.search(r"\b(?:Jan|Feb|Mar|Apr|Aug|Sept?|Oct|Nov|Dec|[ap]\.m)\.$", prefix) and re.match(r"\s+[a-z0-9]", value[match.end():]):
+            continue
         if match.end() <= limit:
             ends.append(match.end())
     return value[:ends[-1]].strip() if ends else text(value, limit)
