@@ -22,16 +22,16 @@ window.DEFAULT_SLIDES_DATA = {
       "summary": "The Department of Mechanical and Aerospace Engineering prepares students for leadership across aeronautics, space exploration, automotive engineering, robotics, and advanced manufacturing. Our programs combine rigorous analytical foundations with immersive laboratory practice.",
       "programs": [
         {
-          "name": "B.S. in Aerospace Engineering",
+          "name": "Aerospace Engineering (B.S.E.)",
           "note": "ABET Accredited"
         },
         {
-          "name": "B.S. in Mechanical Engineering",
+          "name": "Mechanical Engineering (B.S.E.)",
           "note": "ABET Accredited"
         },
         {
-          "name": "Accelerated Degree Program (AGDP)",
-          "note": "Earn B.S. + M.S. in 5 Years"
+          "name": "Accelerated Graduate Degree Program (AGDP)",
+          "note": "Bachelor's + Master's With One Added Year"
         },
         {
           "name": "Graduate Programs",
@@ -43,26 +43,26 @@ window.DEFAULT_SLIDES_DATA = {
       "metrics": [
         {
           "value": "2",
-          "label": "ABET B.S. Degrees"
+          "label": "ABET-Accredited Degrees"
         },
         {
           "value": "5 Yr",
           "label": "Accelerated B.S. + M.S."
         },
         {
-          "value": "100%",
-          "label": "Hands-On Labs"
+          "value": "75+",
+          "label": "Engineering Labs"
         },
         {
-          "value": "Top 50",
-          "label": "Public Engineering"
+          "value": "Ph.D.",
+          "label": "In Both Disciplines"
         }
       ],
       "facilities": [
-        "Floyd Hall Project Bays",
-        "Supersonic Wind Tunnel",
-        "Plasma Space Chambers",
-        "CAE Computer Labs"
+        "Student Projects Lab (G-112)",
+        "Applied Aerodynamics Lab",
+        "Plasma Experiments Lab (ALPE)",
+        "CAE Center (C-222)"
       ]
     },
     {
@@ -77,23 +77,23 @@ window.DEFAULT_SLIDES_DATA = {
           "name": "Bronco Racing (Formula SAE)",
           "subtitle": "Collegiate Design Series",
           "logo": "images/teams/bronco-racing-logo.png",
-          "desc": "Students design, build, and race formula-style competition cars from scratch. The team develops both combustion and electric vehicle powertrains, competing annually at Michigan International Speedway.",
-          "location": "Floyd Hall Student Projects Bay",
+          "desc": "Students design, build, and race formula-style competition cars from scratch. The team now builds an electric car for Formula SAE, held each year at Michigan International Speedway.",
+          "location": "Student Projects Lab, Floyd Hall G-112",
           "contact": "@broncoracing • broncoracing.org",
           "highlights": [
-            "Combustion & EV Formula SAE race vehicle divisions",
-            "Annual Formula SAE competition at Michigan Int'l Speedway",
-            "Custom CAD monocoque chassis, active aerodynamics & telemetry",
-            "Hands-on engine tuning, battery management & composites layup"
+            "Electric Formula SAE race car, designed and built by students",
+            "Formula SAE competition at Michigan International Speedway",
+            "Student-designed chassis, aerodynamics and electronics",
+            "Hands-on design, fabrication, battery and composites work"
           ],
           "stats": [
             {
-              "value": "120+",
-              "label": "Global Teams"
+              "value": "100+",
+              "label": "Teams at Formula SAE Michigan"
             },
             {
-              "value": "2 Div",
-              "label": "Combustion & EV"
+              "value": "EV",
+              "label": "Formula SAE Electric"
             }
           ],
           "image": "images/original9.jpg"
@@ -113,22 +113,22 @@ window.DEFAULT_SLIDES_DATA = {
           "subtitle": "Off-Road Vehicle Engineering",
           "logo": "images/teams/baja-logo.png",
           "desc": "Challenges engineering students to design and fabricate a rugged single-seat off-road vehicle built to withstand severe punishing terrain, rock crawls, and endurance courses across national SAE events.",
-          "location": "Floyd Hall Student Projects Bay",
+          "location": "Student Projects Lab, Floyd Hall G-112",
           "contact": "@broncobaja • rso-broncobaja@wmich.edu",
           "highlights": [
             "Single-seat rugged all-terrain off-road competition vehicle",
-            "Custom student-designed 4WD drivetrain & long-travel suspension",
-            "National SAE rock crawl, sled pull & 4-hour endurance events",
-            "Severe load simulation, FEA structural modeling & welding"
+            "Student-designed drivetrain and suspension",
+            "Baja SAE dynamic events and a four-hour endurance race",
+            "Structural modeling, fabrication and welding"
           ],
           "stats": [
             {
-              "value": "4WD",
-              "label": "Custom Drivetrain"
+              "value": "4 Hr",
+              "label": "Endurance Race"
             },
             {
-              "value": "100%",
-              "label": "Student Built"
+              "value": "Baja SAE",
+              "label": "Collegiate Design Series"
             }
           ],
           "image": "images/teams/baja-race.jpg"
@@ -147,14 +147,14 @@ window.DEFAULT_SLIDES_DATA = {
           "name": "Sunseeker Solar Car Project",
           "subtitle": "Renewable Energy Racing",
           "logo": "images/teams/sunseeker-logo.jpg",
-          "desc": "Founded in 1990, Sunseeker is a 30+ year WMU tradition. Students design, manufacture, and race highway-capable solar electric vehicles in the Formula Sun Grand Prix and the American Solar Challenge.",
-          "location": "Floyd Hall Solar Workshop",
+          "desc": "Founded in 1990, Sunseeker is a 30+ year WMU tradition. Students design, build, and race solar electric vehicles in the Formula Sun Grand Prix and the American Solar Challenge.",
+          "location": "Floyd Hall, Parkview Campus",
           "contact": "@wmusolarcar • sunseekerwmu.org",
           "highlights": [
             "30+ year WMU solar engineering legacy since 1990",
-            "Custom carbon-fiber aerodynamic shell & solar array design",
+            "Student-built aeroshell and solar array",
             "Formula Sun Grand Prix track race & American Solar Challenge",
-            "High-efficiency regenerative braking & battery thermal systems"
+            "Battery, motor and electrical systems designed by students"
           ],
           "stats": [
             {
@@ -182,18 +182,18 @@ window.DEFAULT_SLIDES_DATA = {
           "name": "AIAA Pegasus Chapter",
           "subtitle": "Aeronautics & Astronautics",
           "logo": "images/teams/aiaa-pegasus-logo.jpg",
-          "desc": "WMU's premier aerospace organization hosting three active engineering project divisions: RCAT (Design/Build/Fly aircraft), ARC (NASA Student Launch Initiative rocketry), and the Bronco Propulsion Laboratory.",
+          "desc": "WMU's AIAA student chapter runs three project teams: RCAT (Design/Build/Fly aircraft), ARC (NASA Student Launch rocketry), and the Bronco Propulsion Laboratory.",
           "location": "Floyd Hall Room F-209",
-          "contact": "@wmuaiaa • wmuaiaa.org",
+          "contact": "@wmuaiaa • rso-aiaa@wmich.edu",
           "highlights": [
-            "ARC Division: NASA Student Launch Initiative high-power rocketry",
-            "RCAT Division: AIAA Design/Build/Fly mission aircraft design",
-            "Bronco Propulsion Lab: Hybrid and solid rocket motor static testing",
-            "Annual national aerospace fly-offs and AIAA conferences"
+            "ARC (Advanced Rocketry Club): NASA Student Launch rocketry",
+            "RCAT (Remote Control Aircraft Team): AIAA Design/Build/Fly",
+            "Bronco Propulsion Lab: developing WMU's first solid rocket motor",
+            "Amateur rocketry and RC aircraft events"
           ],
           "stats": [
             {
-              "value": "3 Div",
+              "value": "3 Teams",
               "label": "ARC • RCAT • BPL"
             },
             {
@@ -211,29 +211,24 @@ window.DEFAULT_SLIDES_DATA = {
       "duration": 12000,
       "badge": "Student organizations",
       "title": "Western Aerospace Launch Initiative (WALI)",
-      "subtitle": "CubeSats & High-Altitude Research  •  Aeronautics, rocketry, small satellite development, and autonomous mobility",
+      "subtitle": "CubeSats & Small Satellites  •  Aeronautics, rocketry, small satellite development, and autonomous mobility",
       "orgs": [
         {
           "name": "Western Aerospace Launch Initiative (WALI)",
-          "subtitle": "CubeSats & High-Altitude Research",
+          "subtitle": "CubeSats & Small Satellites",
           "logo": "images/teams/wali-logo.png",
-          "desc": "Dedicated to the engineering, fabrication, testing, and orbital launch of small satellites (CubeSats). Members gain practical experience in CAD, orbital simulation, telemetry, and high-altitude balloon flights.",
+          "desc": "Dedicated to the engineering, fabrication, testing, and launch of small satellites (CubeSats). Members gain practical experience in CAD, soldering, and orbital simulation.",
           "location": "Floyd Hall Room G-204",
-          "contact": "@wali.wmu • wali-wmu.org",
+          "contact": "@wali.wmu • waliwmu.wixsite.com/wali",
           "highlights": [
-            "WMU CubeSat satellite design for low Earth orbit (LEO) research",
-            "High-altitude scientific balloon flights with telemetry payloads",
-            "Custom VHF/UHF ground station communications tracking",
-            "Radiation-hardened avionics & solar deployment mechanisms"
+            "Student team developing a working CubeSat",
+            "Hands-on CAD, soldering and orbital simulation",
+            "Works in the Space Flight Dynamics and Control Lab in Floyd Hall"
           ],
           "stats": [
             {
               "value": "CubeSat",
-              "label": "Orbital Flights"
-            },
-            {
-              "value": "100k ft",
-              "label": "Near-Space Flight"
+              "label": "Student Satellite Mission"
             }
           ],
           "image": "images/teams/wali-cubesat.jpg"
@@ -245,31 +240,20 @@ window.DEFAULT_SLIDES_DATA = {
       "type": "rso-trio",
       "duration": 12000,
       "badge": "Student organizations",
-      "title": "Autonomous Vehicles at WMU",
-      "subtitle": "Connected & Intelligent Mobility  •  Aeronautics, rocketry, small satellite development, and autonomous mobility",
+      "title": "Bronco Autonomy",
+      "subtitle": "Autonomous Vehicles  •  Aeronautics, rocketry, small satellite development, and autonomous mobility",
       "orgs": [
         {
-          "name": "Autonomous Vehicles at WMU",
-          "subtitle": "Connected & Intelligent Mobility",
+          "name": "Bronco Autonomy",
+          "subtitle": "Autonomous Vehicles",
           "logo": "images/wmu-brandmark-official.svg",
-          "desc": "An interdisciplinary engineering team working in concert with faculty research labs on autonomous navigation algorithms, sensor fusion (LiDAR, radar, cameras), and electric vehicle efficiency.",
-          "location": "Energy Efficient & Autonomous Vehicles Lab",
-          "contact": "wmich.edu/autonomous-vehicles",
+          "desc": "A student organization dedicated to learning about and experimenting with autonomous vehicles. Members aim to enter autonomous vehicle competitions in the near future.",
+          "location": "College of Engineering and Applied Sciences",
+          "contact": "rso-avwmu@wmich.edu • experiencewmu.wmich.edu",
           "highlights": [
-            "Connected & automated full-scale test vehicle navigation",
-            "Multi-sensor fusion: LiDAR, mmWave Radar & AI stereo vision",
-            "Energy-efficient powertrain controls & trajectory planning",
-            "Real-time vehicle-to-everything (V2X) communication research"
-          ],
-          "stats": [
-            {
-              "value": "LiDAR",
-              "label": "Sensor Fusion"
-            },
-            {
-              "value": "Level 4",
-              "label": "Autonomous AI"
-            }
+            "Learn and experiment with autonomous vehicle technology",
+            "Working toward autonomous vehicle competitions",
+            "Formerly listed as Autonomous Vehicles at WMU"
           ],
           "image": "images/teams/autonomous-pod.jpg"
         }
@@ -287,24 +271,13 @@ window.DEFAULT_SLIDES_DATA = {
           "name": "ASME Student Section",
           "subtitle": "American Society of Mechanical Engineers",
           "logo": "images/wmu-brandmark-official.svg",
-          "desc": "Connects mechanical engineering students with practicing professionals and alumni. Hosts regional plant tours, engineering workshops, resume reviews, and student technical design competitions.",
-          "location": "Floyd Hall Department Hub",
-          "contact": "rso-asme@wmich.edu • experiencewmu.wmich.edu",
+          "desc": "The WMU student section of the American Society of Mechanical Engineers, for students building mechanical engineering knowledge and professional skills.",
+          "location": "College of Engineering and Applied Sciences",
+          "contact": "experiencewmu.wmich.edu/organization/asme",
           "highlights": [
-            "Professional networking with aerospace & automotive alumni",
-            "Regional engineering plant tours, workshops & design reviews",
-            "Student design paper competitions & FE Exam review bootcamps",
-            "Annual leadership conferences & industry mentorship"
-          ],
-          "stats": [
-            {
-              "value": "150+",
-              "label": "Student Members"
-            },
-            {
-              "value": "Top 10",
-              "label": "National Section"
-            }
+            "Student section of the American Society of Mechanical Engineers",
+            "For students in mechanical engineering",
+            "Join through ExperienceWMU"
           ],
           "image": "images/original4.jpg"
         }
@@ -315,31 +288,20 @@ window.DEFAULT_SLIDES_DATA = {
       "type": "rso-trio",
       "duration": 12000,
       "badge": "Student organizations",
-      "title": "SMASH (Solid Mechanics & Structures Hub)",
-      "subtitle": "Materials & Finite Element Modeling  •  Professional engineering societies, robotics, and applied mechanics",
+      "title": "SMASH (Solid Mechanics and Structures Hub)",
+      "subtitle": "Solid Mechanics & Structures  •  Professional engineering societies, robotics, and applied mechanics",
       "orgs": [
         {
-          "name": "SMASH (Solid Mechanics & Structures Hub)",
-          "subtitle": "Materials & Finite Element Modeling",
+          "name": "SMASH (Solid Mechanics and Structures Hub)",
+          "subtitle": "Solid Mechanics & Structures",
           "logo": "images/wmu-brandmark-official.svg",
-          "desc": "Focuses on advanced mechanical design, finite element analysis (FEA), composite material testing, and structural integrity analysis in collaboration with department research facilities.",
-          "location": "Floyd Hall Materials Testing Lab",
+          "desc": "A registered student organization focused on solid mechanics and structures, built around research projects and hands-on building.",
+          "location": "College of Engineering and Applied Sciences",
           "contact": "experiencewmu.wmich.edu/organization/smash",
           "highlights": [
-            "Finite Element Analysis (FEA) structural modeling & topology",
-            "Advanced carbon & glass composite fabrication and tensile testing",
-            "Structural failure analysis, fatigue modeling & strain gauging",
-            "Collaboration with department mechanical research centers"
-          ],
-          "stats": [
-            {
-              "value": "100+",
-              "label": "FEA Simulations"
-            },
-            {
-              "value": "ISO",
-              "label": "Composites Testing"
-            }
+            "Research projects in solid mechanics and structures",
+            "Hands-on building",
+            "Join through ExperienceWMU"
           ],
           "image": "images/original12.jpg"
         }
@@ -350,30 +312,29 @@ window.DEFAULT_SLIDES_DATA = {
       "type": "rso-trio",
       "duration": 12000,
       "badge": "Student organizations",
-      "title": "Bronco Robotics",
-      "subtitle": "Mechatronics & Automation  •  Professional engineering societies, robotics, and applied mechanics",
+      "title": "Bronco Robotics Club",
+      "subtitle": "Competitive Robotics  •  Professional engineering societies, robotics, and applied mechanics",
       "orgs": [
         {
-          "name": "Bronco Robotics",
-          "subtitle": "Mechatronics & Automation",
+          "name": "Bronco Robotics Club",
+          "subtitle": "Competitive Robotics",
           "logo": "images/wmu-brandmark-official.svg",
-          "desc": "Student-led robotics team designing autonomous ground robots, custom robotic arms, and control systems. Welcomes mechanical, electrical, and computer engineering students for interdisciplinary builds.",
-          "location": "Floyd Hall Maker Space",
+          "desc": "A project-based robotics club with a competitive VEX U team and an NHRL robot combat team. The club meets in Floyd Hall room F-208.",
+          "location": "Floyd Hall Room F-208",
           "contact": "experiencewmu.wmich.edu/organization/robotics",
           "highlights": [
-            "Autonomous ground rovers, robotic manipulators & drone platforms",
-            "Custom PCB circuit design, motor controllers & embedded firmware",
-            "ROS2 navigation stacks, computer vision & SLAM mapping",
-            "Hands-on prototyping in Floyd Hall maker space and machine bays"
+            "Competitive VEX U robotics team",
+            "NHRL robot combat team",
+            "Meets in Floyd Hall room F-208"
           ],
           "stats": [
             {
-              "value": "3+",
-              "label": "Autonomous Bots"
+              "value": "VEX U",
+              "label": "Competition Team"
             },
             {
-              "value": "Multi-Dis",
-              "label": "Engineering Team"
+              "value": "NHRL",
+              "label": "Robot Combat Team"
             }
           ],
           "image": "images/teams/bronco-robotics-maker.jpg"
@@ -389,14 +350,14 @@ window.DEFAULT_SLIDES_DATA = {
       "acronym": "ALPE",
       "director": "Dr. Kristina Lemmer",
       "directorTitle": "Professor of MAE • Hallquist Endowed Professor",
-      "room": "Floyd Hall Propulsion Wing",
+      "room": "Floyd Hall, Parkview Campus",
       "image": "images/labs/alpe-lemmer.jpg",
       "highlights": [
         "Advanced space electric propulsion research and plasma diagnostics",
-        "Vacuum chamber space simulation testing spacecraft-thruster interactions",
-        "High-power Hall thruster plume measurements and optical laser diagnostics",
-        "Cathode erosion analysis, propellant efficiency & magnetic shielding studies",
-        "Funded by NASA Glenn, AFOSR, Air Force Research Lab & Hallquist Endowment"
+        "Vacuum chambers that simulate the space environment",
+        "Hall effect thruster research",
+        "Founded by Dr. Lemmer after she joined WMU in 2012",
+        "Funded by AFOSR, NSF, AFRL, NASA and the Michigan Space Grant Consortium"
       ],
       "tags": [
         "Electric propulsion",
@@ -405,19 +366,19 @@ window.DEFAULT_SLIDES_DATA = {
         "Space environment"
       ],
       "sponsors": [
-        "NASA Glenn & Marshall",
+        "NASA",
         "Air Force Office of Scientific Research (AFOSR)",
         "Air Force Research Laboratory (AFRL)",
-        "Hallquist Endowed Professorship"
+        "National Science Foundation"
       ],
       "stats": [
         {
-          "value": "3+",
-          "label": "Space Simulation Chambers"
+          "value": "2012",
+          "label": "Dr. Lemmer Joined WMU"
         },
         {
-          "value": "15+",
-          "label": "Years Plasma Thruster Innovation"
+          "value": "HET",
+          "label": "Hall Effect Thruster Research"
         }
       ],
       "overlayTag": "High-vacuum space simulation"
@@ -431,25 +392,25 @@ window.DEFAULT_SLIDES_DATA = {
       "acronym": "AERO",
       "director": "Dr. Tianshu Liu",
       "directorTitle": "Director  •  Applied Aerodynamics",
-      "room": "Floyd Hall Wind Tunnel Wing",
+      "room": "Kalamazoo International Airport",
       "image": "images/original5.jpg",
-      "overlayTag": "Supersonic and subsonic wind tunnels",
+      "overlayTag": "Low-speed wind tunnels",
       "highlights": [
-        "Advanced design Mach 1.5–3.0 supersonic and subsonic wind tunnels",
-        "Small gas turbine engine test cell and acoustic flow diagnostic systems",
-        "Molecular pressure- and temperature-sensitive optical paint measurement",
-        "Particle Image Velocimetry (PIV) and boundary layer transition diagnostics",
-        "Aerodynamic drag reduction research for commercial & defense aircraft"
+        "Advanced Design Wind Tunnel: low-speed, closed-circuit, 6 to 73 m/s",
+        "Small Wind Tunnel with speeds up to 50 m/s",
+        "Small turbine engine test cell",
+        "Pressure- and temperature-sensitive paint measurements",
+        "Stereoscopic particle image velocimetry (SPIV)"
       ],
       "tags": [
-        "Mach 1.5–3.0 Supersonic Tunnel",
+        "Low-Speed Wind Tunnels",
         "Laser Diagnostics",
-        "Optical Surface Paint"
+        "Pressure-Sensitive Paint"
       ],
       "stats": [
         {
-          "value": "Mach 3",
-          "label": "Supersonic Tunnel"
+          "value": "73 m/s",
+          "label": "Advanced Design Wind Tunnel"
         },
         {
           "value": "PIV",
@@ -462,29 +423,29 @@ window.DEFAULT_SLIDES_DATA = {
       "type": "lab-spotlight",
       "duration": 14000,
       "badge": "Research laboratory",
-      "labName": "Automotive Lab & CAViDS",
+      "labName": "Automotive Systems Lab & CAViDS",
       "acronym": "CAViDS",
-      "director": "Dr. Claudia Fajardo",
-      "directorTitle": "Director  •  Automotive Lab & CAViDS",
-      "room": "Floyd Hall Automotive Research Wing",
+      "director": "Dr. Claudia Fajardo-Hansford",
+      "directorTitle": "Director  •  Automotive Systems Lab & CAViDS",
+      "room": "Floyd Hall G-114",
       "image": "images/labs/ecocar-team.jpg",
-      "overlayTag": "Powertrain, EcoCAR and autonomy",
+      "overlayTag": "Powertrain and vehicle testing",
       "highlights": [
         "Center for Advanced Vehicle Design and Simulation (CAViDS)",
-        "Single-cylinder optical research engine with pulsed Nd:YAG laser imaging",
-        "EcoCAR EV Innovation Challenge in direct collaboration with General Motors",
-        "Advanced chassis dynamometer testing and battery pack thermal profiling",
-        "Autonomous vehicle perception benchmarking with LiDAR & radar sensor suites"
+        "Single-cylinder optical research engine and Nd:YAG laser in the Combustion and Flow Research Lab",
+        "WMU competes in the EcoCAR Innovation Challenge on the GM track, 2026 to 2030",
+        "Chassis dynamometer for vehicle testing",
+        "Dr. Fajardo-Hansford mentors the EcoCAR team on vehicle testing"
       ],
       "tags": [
-        "Single-Cylinder Optical Engine",
-        "Pulsed Nd:YAG Laser",
-        "GM EcoCAR Innovation"
+        "Optical Research Engine",
+        "Nd:YAG Laser",
+        "EcoCAR Innovation Challenge"
       ],
       "stats": [
         {
           "value": "EcoCAR",
-          "label": "GM Innovation Challenge"
+          "label": "Innovation Challenge, GM Track"
         },
         {
           "value": "Optical",
@@ -498,33 +459,25 @@ window.DEFAULT_SLIDES_DATA = {
       "duration": 15000,
       "badge": "Senior design",
       "title": "Senior Engineering Design Conference",
-      "targetDate": "2026-12-08T09:00:00",
-      "location": "Floyd Hall Atrium & Presentation Auditoriums",
+      "targetDate": "2027-04-20T08:00:00",
+      "location": "Floyd Hall, Parkview Campus",
       "image": "images/labs/senior-design.jpg",
-      "description": "Graduating senior engineering teams present capstone design solutions to real-world technical challenges sponsored by aerospace, automotive, and industrial corporate partners.",
-      "callToAction": "Free and Open to the Public • Industry Evaluators & Alumni Welcome",
+      "description": "Graduating senior engineering teams present their capstone design projects, many of them sponsored by industry partners.",
+      "callToAction": "Open to the Public • Tuesday, April 20, 2027, 8 a.m. to 5 p.m.",
       "stats": [
         {
-          "value": "40+",
-          "label": "Capstone Projects"
+          "value": "16",
+          "label": "MAE Projects, Fall 2026"
         },
         {
-          "value": "15+",
-          "label": "Industry Sponsors"
-        },
-        {
-          "value": "100%",
-          "label": "Senior Participation"
-        },
-        {
-          "value": "150+",
-          "label": "Engineering Grads"
+          "value": "25 Min",
+          "label": "Per Team Presentation"
         }
       ],
       "highlights": [
-        "Presentation Auditoriums: Formal capstone briefings before faculty & corporate advisory boards",
-        "Floyd Hall Atrium Demos: Live working exhibits of autonomous vehicles, aircraft & propulsion rigs",
-        "Corporate Recruiting: Direct interaction with hiring managers from aerospace & defense sponsors"
+        "Presentations: 25-minute team talks in Floyd Hall D-wing rooms",
+        "Projects: Mechanical and aerospace teams presented 16 projects in fall 2026",
+        "Visitors: Presentations are open to the public"
       ]
     },
     {
@@ -534,50 +487,50 @@ window.DEFAULT_SLIDES_DATA = {
       "badge": "Careers and co-ops",
       "college": "College of Engineering and Applied Sciences",
       "title": "Engineering Careers & Industry Co-ops",
-      "subtitle": "Elson S. Floyd Hall • Engineering Career Network",
-      "summary": "WMU Mechanical & Aerospace Engineering graduates are recruited by premier aerospace, automotive, defense, and automation companies nationwide. Students gain hands-on experience through paid co-ops, internships, and corporate-sponsored capstones.",
+      "subtitle": "Elson S. Floyd Hall • Parkview Campus",
+      "summary": "WMU engineering students gain hands-on experience through paid co-ops, internships, and industry-sponsored capstone projects, and meet employers at the Engineering Expo held each semester.",
       "programs": [
         {
           "name": "Aerospace & Defense",
-          "note": "Boeing • Lockheed Martin • Pratt & Whitney"
+          "note": "Boeing • Lockheed Martin • Northrop Grumman"
         },
         {
-          "name": "Automotive & E-Mobility",
-          "note": "General Motors • Ford • Stellantis • Denso"
+          "name": "Space",
+          "note": "NASA"
         },
         {
-          "name": "Space Exploration & Tech",
-          "note": "NASA Centers • SpaceX • AFRL • Northrop"
+          "name": "Medical & Manufacturing",
+          "note": "Stryker • Parker Hannifin"
         },
         {
-          "name": "Advanced Manufacturing",
-          "note": "Stryker • Eaton • Parker Hannifin • Whirlpool"
+          "name": "Automotive",
+          "note": "GM-Sponsored EcoCAR Innovation Challenge"
         }
       ],
       "image": "images/original7.jpg",
-      "caption": "WMU engineering students connecting with aerospace and automotive recruiters at Floyd Hall",
+      "caption": "WMU engineering students meeting employers",
       "metrics": [
         {
-          "value": "$75,500",
-          "label": "Avg Starting Salary"
+          "value": "$70K+",
+          "label": "Median Starting Salary ($70K–$80K)"
         },
         {
-          "value": "95%+",
-          "label": "Career Placement"
+          "value": "97%",
+          "label": "Jobs Related to Degree"
         },
         {
-          "value": "50+",
-          "label": "Annual Co-op Employers"
+          "value": "100+",
+          "label": "Employers at Engineering Expo"
         },
         {
-          "value": "100%",
-          "label": "Paid Internships"
+          "value": "Paid",
+          "label": "Internships & Co-ops"
         }
       ],
       "coopFeatures": [
-        "Paid Corporate Co-ops & Aerospace Internships",
-        "Industry-Sponsored Capstone Design Projects",
-        "Annual Floyd Hall Engineering Career Fair"
+        "Paid Co-ops & Internships",
+        "Industry-Sponsored Capstone Projects",
+        "Engineering Expo Each Semester"
       ]
     },
     {
@@ -591,16 +544,16 @@ window.DEFAULT_SLIDES_DATA = {
           "category": "Academic advising",
           "badgeClass": "badge-gold",
           "title": "Accelerated Graduate Degree Program (AGDP)",
-          "desc": "Qualifying undergraduate students can earn both a B.S. and an M.S. in Mechanical or Aerospace Engineering in 5 years. Schedule an advising session in Floyd Hall Room E-102.",
+          "desc": "Qualifying undergraduates can earn a bachelor's and a master's degree in mechanical or aerospace engineering with one additional year. Ask an advisor in Floyd Hall Room E-102.",
           "contact": "Floyd Hall Room E-102 • Advising Office",
           "bullets": [
-            "Earn both B.S. and M.S. degrees in only 5 years",
-            "Double-count up to 12 graduate credit hours toward both degrees",
-            "Waived GRE requirement for WMU undergraduates with GPA 3.25+",
-            "Aerospace & Mechanical Engineering graduate thesis tracks",
-            "Dedicated faculty advising in Floyd Hall Room E-102"
+            "Bachelor's plus master's degree with one additional year",
+            "Double-count up to 12 graduate credits (9 for aerospace)",
+            "Aerospace M.S.: the AGDP pathway does not require the GRE",
+            "Mechanical Engineering (M.S.E.) and Aerospace Engineering (M.S.)",
+            "Ask CEAS Advising in Room E-102 about eligibility"
           ],
-          "metaHighlight": "Eligibility: GPA 3.25+ • 12 Grad Credits Count Double"
+          "metaHighlight": "Eligibility: ask CEAS Advising • Up to 12 credits count twice"
         }
       ]
     },
@@ -614,17 +567,17 @@ window.DEFAULT_SLIDES_DATA = {
         {
           "category": "Research positions",
           "badgeClass": "badge-slate",
-          "title": "Undergraduate Research Assistantships",
-          "desc": "Research positions are available in the Plasma Propulsion Lab (ALPE), Autonomous Vehicles Lab (EEAV), and Aerodynamics Lab. Contact lab directors directly for application details.",
-          "contact": "Floyd Hall Research Wing • Contact Lab Directors",
+          "title": "Undergraduate Research",
+          "desc": "Undergraduates work in department research labs, including the Aerospace Laboratory for Plasma Experiments. Ask a lab's faculty director about openings.",
+          "contact": "Contact faculty lab directors",
           "bullets": [
-            "Paid undergraduate positions in ALPE Plasma, CAViDS & Aero Labs",
-            "Work directly on NASA Glenn, AFOSR & defense-sponsored grants",
-            "Direct laboratory training in space vacuum chambers and optical lasers",
-            "Co-author academic conference papers and journal publications",
-            "Apply directly with CV & unofficial transcript to lab directors"
+            "Aerospace Laboratory for Plasma Experiments (ALPE)",
+            "Applied Aerodynamics Laboratory",
+            "Energy Efficient and Autonomous Vehicles Lab",
+            "Ask the lab director about openings and how to apply",
+            "Full lab list: wmich.edu/mechanical-aerospace/research"
           ],
-          "metaHighlight": "Funding: paid NASA, AFRL & Industry Research Assistantships"
+          "metaHighlight": "Lab list: wmich.edu/mechanical-aerospace/research"
         }
       ]
     },
@@ -638,17 +591,17 @@ window.DEFAULT_SLIDES_DATA = {
         {
           "category": "Facilities and support",
           "badgeClass": "badge-brown",
-          "title": "CAE Computer Center & Tutoring",
-          "desc": "The Floyd Hall Computer Aided Engineering Center is open 24/7 with valid Bronco Card access. Walk-in engineering tutoring is available Monday through Thursday in the student study lounge.",
-          "contact": "Floyd Hall Center • Open 24/7 with Bronco Card",
+          "title": "CAE Computer Center",
+          "desc": "The Computer Aided Engineering Center's main open lab is in Floyd Hall Room C-222. It is open Monday through Thursday 8 a.m. to 10 p.m. and Friday 8 a.m. to 7 p.m., and closed on weekends.",
+          "contact": "Floyd Hall Room C-222 • (269) 276-3283",
           "bullets": [
-            "CAE computer lab open 24/7 with active student Bronco Card",
-            "Free walk-in engineering peer tutoring Monday through Thursday",
-            "Siemens NX, SolidWorks, MATLAB, ANSYS FEA & CFD suites",
-            "High-speed 3D printing and rapid prototyping resources",
-            "Remote workstation access available via WMU Virtual Lab (VCL)"
+            "Main open lab in C-222, service room in C-225",
+            "Monday to Thursday 8 a.m. to 10 p.m., Friday 8 a.m. to 7 p.m.",
+            "Closed Saturday and Sunday",
+            "SolidWorks, Siemens NX, MATLAB and Ansys",
+            "Remote access to CAE lab computers"
           ],
-          "metaHighlight": "Open 24/7 with a Bronco Card • Free Peer Tutoring"
+          "metaHighlight": "Mon–Thu 8 a.m.–10 p.m. • Fri 8 a.m.–7 p.m."
         }
       ]
     },
@@ -661,8 +614,7 @@ window.DEFAULT_SLIDES_DATA = {
       "chair": "Dr. Peter Gustafson, Department Chair (Office: F-234)",
       "office": "Main Department Office: Floyd Hall, Room F-234",
       "phone": "(269) 276-3420",
-      "email": "mae-info@wmich.edu",
-      "hours": "Monday – Friday: 8:00 AM – 5:00 PM",
+      "hours": "",
       "rooms": [],
       "qrUrl": "https://wmich.edu/mechanical-aerospace",
       "qrLabel": "Scan for Department Information",
@@ -678,21 +630,21 @@ window.DEFAULT_SLIDES_DATA = {
           "phone": "(269) 276-3270"
         },
         {
-          "dept": "Student Projects & Machine Shop",
-          "room": "G-Wing",
-          "phone": "Ground Floor"
+          "dept": "Student Projects Lab",
+          "room": "G-112",
+          "phone": "Machine Shop: G-111"
         },
         {
-          "dept": "CAE Computer Center & Tutoring",
-          "room": "E-204",
-          "phone": "24/7 Access"
+          "dept": "CAE Computer Center",
+          "room": "C-222",
+          "phone": "(269) 276-3283"
         }
       ],
       "portalFeatures": [
-        "Real-Time Course Schedules & Curriculum Track Guides",
-        "Faculty Office Hours, Directory & Research Publications",
-        "Undergraduate Lab Research & Student Org Applications",
-        "Senior Capstone Showcase Archives & Project Briefs"
+        "Degree Programs & Accreditation",
+        "Faculty & Staff Directory",
+        "Research Labs",
+        "Advising & Contact Information"
       ]
     },
     {
@@ -700,12 +652,11 @@ window.DEFAULT_SLIDES_DATA = {
       "type": "wayfinding",
       "duration": 14000,
       "badge": "Facilities directory",
-      "title": "Floyd Hall Labs, Bays & Student Spaces",
+      "title": "Floyd Hall Labs & Student Spaces",
       "chair": "Dr. Peter Gustafson, Department Chair (Office: F-234)",
       "office": "Main Department Office: Floyd Hall, Room F-234",
       "phone": "(269) 276-3420",
-      "email": "mae-info@wmich.edu",
-      "hours": "Monday – Friday: 8:00 AM – 5:00 PM",
+      "hours": "",
       "rooms": [
         {
           "label": "MAE Department Main Office",
@@ -716,36 +667,36 @@ window.DEFAULT_SLIDES_DATA = {
           "room": "E-102"
         },
         {
-          "label": "AIAA Pegasus Aerospace Hub",
+          "label": "AIAA Pegasus Chapter",
           "room": "F-209"
         },
         {
-          "label": "WALI Space & SmallSat Lab",
+          "label": "Bronco Robotics Club",
+          "room": "F-208"
+        },
+        {
+          "label": "WALI (Western Aerospace Launch Initiative)",
           "room": "G-204"
         },
         {
-          "label": "ALPE Plasma Propulsion Lab",
-          "room": "Propulsion Wing"
+          "label": "Student Projects Lab",
+          "room": "G-112"
         },
         {
-          "label": "Applied Aerodynamics Wind Tunnels",
-          "room": "Wind Tunnel Wing"
+          "label": "College Machine Shop",
+          "room": "G-111"
         },
         {
-          "label": "Materials Testing & Structures Lab",
-          "room": "G-115"
+          "label": "Automotive Systems Lab",
+          "room": "G-114"
         },
         {
-          "label": "Student Projects & Machine Bay",
-          "room": "Ground Floor Bays"
+          "label": "CAE Center Main Open Lab",
+          "room": "C-222"
         },
         {
-          "label": "CAE Center & 24/7 Computer Lab",
-          "room": "E-204"
-        },
-        {
-          "label": "Autonomous Vehicles & Robotics Lab",
-          "room": "CAViDS Center"
+          "label": "CAE Center Service Room",
+          "room": "C-225"
         }
       ],
       "qrUrl": "",
