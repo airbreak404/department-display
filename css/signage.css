@@ -57,7 +57,6 @@ body {
 .badge-pill,
 .announcement-badge,
 .overview-college-tag,
-.weather-icon,
 .hud-divider {
   display: none !important;
 }
@@ -315,3 +314,18 @@ body {
 .progress-track { background: #3A2A22 !important; }
 .ann-count-1 .announcement-bullets-list li { font-size: 34px !important; padding: 22px 0 !important; }
 .announcement-desc { font-size: 32px !important; }
+
+/* ---- Weather icon: one line-drawn set, coloured by the header text ---- */
+
+.weather-badge { display: flex !important; align-items: center !important; gap: 14px !important; }
+.weather-icon { display: none; width: 38px; height: 38px; background: var(--ink) !important; -webkit-mask: center / contain no-repeat; mask: center / contain no-repeat; }
+.weather-icon[class*="wx-"] { display: block; }
+.weather-icon.wx-clear { -webkit-mask-image: url("../images/weather/clear.svg"); mask-image: url("../images/weather/clear.svg"); }
+.weather-icon.wx-mostly-clear { -webkit-mask-image: url("../images/weather/mostly-clear.svg"); mask-image: url("../images/weather/mostly-clear.svg"); }
+.weather-icon.wx-partly-cloudy { -webkit-mask-image: url("../images/weather/partly-cloudy.svg"); mask-image: url("../images/weather/partly-cloudy.svg"); }
+.weather-icon.wx-overcast { -webkit-mask-image: url("../images/weather/overcast.svg"); mask-image: url("../images/weather/overcast.svg"); }
+.weather-icon.wx-fog { -webkit-mask-image: url("../images/weather/fog.svg"); mask-image: url("../images/weather/fog.svg"); }
+.weather-icon.wx-drizzle { -webkit-mask-image: url("../images/weather/drizzle.svg"); mask-image: url("../images/weather/drizzle.svg"); }
+.weather-icon.wx-rain { -webkit-mask-image: url("../images/weather/rain.svg"); mask-image: url("../images/weather/rain.svg"); }
+.weather-icon.wx-snow { -webkit-mask-image: url("../images/weather/snow.svg"); mask-image: url("../images/weather/snow.svg"); }
+.weather-icon.wx-thunderstorm { -webkit-mask-image: url("../images/weather/thunderstorm.svg"); mask-image: url("../images/weather/thunderstorm.svg"); }
