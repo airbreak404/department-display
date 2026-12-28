@@ -47,32 +47,32 @@ class WeatherService {
   getWeatherCondition(code) {
     // WMO Weather interpretation codes (WW)
     const codeMap = {
-      0: { desc: 'Clear Sky', icon: '☀️' },
-      1: { desc: 'Mainly Clear', icon: '🌤️' },
-      2: { desc: 'Partly Cloudy', icon: '⛅' },
-      3: { desc: 'Overcast', icon: '☁️' },
-      45: { desc: 'Foggy', icon: '🌫️' },
-      48: { desc: 'Depositing Rime Fog', icon: '🌫️' },
-      51: { desc: 'Light Drizzle', icon: '🌦️' },
-      53: { desc: 'Moderate Drizzle', icon: '🌧️' },
-      55: { desc: 'Dense Drizzle', icon: '🌧️' },
-      61: { desc: 'Slight Rain', icon: '🌦️' },
-      63: { desc: 'Moderate Rain', icon: '🌧️' },
-      65: { desc: 'Heavy Rain', icon: '🌧️' },
-      71: { desc: 'Slight Snow', icon: '🌨️' },
-      73: { desc: 'Moderate Snow', icon: '❄️' },
-      75: { desc: 'Heavy Snow', icon: '❄️' },
-      80: { desc: 'Rain Showers', icon: '🌦️' },
-      81: { desc: 'Moderate Showers', icon: '🌧️' },
-      82: { desc: 'Violent Showers', icon: '⛈️' },
-      85: { desc: 'Snow Showers', icon: '🌨️' },
-      86: { desc: 'Heavy Snow Showers', icon: '❄️' },
-      95: { desc: 'Thunderstorm', icon: '⛈️' },
-      96: { desc: 'Thunderstorm with Hail', icon: '⛈️' },
-      99: { desc: 'Severe Thunderstorm', icon: '⛈️' }
+      0: { desc: 'Clear sky', icon: '' },
+      1: { desc: 'Mainly clear', icon: '' },
+      2: { desc: 'Partly cloudy', icon: '' },
+      3: { desc: 'Overcast', icon: '' },
+      45: { desc: 'Foggy', icon: '' },
+      48: { desc: 'Depositing rime fog', icon: '' },
+      51: { desc: 'Light drizzle', icon: '' },
+      53: { desc: 'Moderate drizzle', icon: '' },
+      55: { desc: 'Dense drizzle', icon: '' },
+      61: { desc: 'Slight rain', icon: '' },
+      63: { desc: 'Moderate rain', icon: '' },
+      65: { desc: 'Heavy rain', icon: '' },
+      71: { desc: 'Slight snow', icon: '' },
+      73: { desc: 'Moderate snow', icon: '' },
+      75: { desc: 'Heavy snow', icon: '' },
+      80: { desc: 'Rain showers', icon: '' },
+      81: { desc: 'Moderate showers', icon: '' },
+      82: { desc: 'Violent showers', icon: '' },
+      85: { desc: 'Snow showers', icon: '' },
+      86: { desc: 'Heavy snow showers', icon: '' },
+      95: { desc: 'Thunderstorm', icon: '' },
+      96: { desc: 'Thunderstorm with hail', icon: '' },
+      99: { desc: 'Severe thunderstorm', icon: '' }
     };
 
-    return codeMap[code] || { desc: 'Kalamazoo, MI', icon: '🌤️' };
+    return codeMap[code] || { desc: 'Kalamazoo, MI', icon: '' };
   }
 
   render(current) {

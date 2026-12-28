@@ -61,14 +61,14 @@ class KioskControls {
       this.statusDot.classList.toggle('paused', isPaused);
     }
     if (this.statusText) {
-      this.statusText.textContent = isPaused ? 'PAUSED' : 'LIVE';
+      this.statusText.textContent = isPaused ? 'Paused' : '';
     }
   }
 
   toggleTestMode() {
     const active = this.slideshow.toggleTestMode();
     if (this.statusText) {
-      this.statusText.textContent = active ? 'PREVIEW (2S)' : 'LIVE';
+      this.statusText.textContent = active ? 'Preview (2 s)' : '';
     }
   }
 

@@ -15,8 +15,8 @@
       "id": "department-overview",
       "type": "split-overview",
       "duration": 15000,
-      "badge": "DEPARTMENT OVERVIEW",
-      "college": "COLLEGE OF ENGINEERING & APPLIED SCIENCES",
+      "badge": "Department overview",
+      "college": "College of Engineering and Applied Sciences",
       "title": "Mechanical & Aerospace Engineering",
       "subtitle": "Elson S. Floyd Hall • Parkview Campus • Kalamazoo, MI",
       "summary": "The Department of Mechanical and Aerospace Engineering prepares students for leadership across aeronautics, space exploration, automotive engineering, robotics, and advanced manufacturing. Our programs combine rigorous analytical foundations with immersive laboratory practice.",
@@ -69,7 +69,7 @@
       "id": "rso-motorsports-bronco-racing",
       "type": "rso-trio",
       "duration": 12000,
-      "badge": "STUDENT ORGANIZATIONS",
+      "badge": "Student organizations",
       "title": "Bronco Racing (Formula SAE)",
       "subtitle": "Collegiate Design Series  •  Hands-on vehicle engineering, fabrication, and national collegiate competitions",
       "orgs": [
@@ -104,7 +104,7 @@
       "id": "rso-motorsports-bronco-baja-sae",
       "type": "rso-trio",
       "duration": 12000,
-      "badge": "STUDENT ORGANIZATIONS",
+      "badge": "Student organizations",
       "title": "Bronco Baja SAE",
       "subtitle": "Off-Road Vehicle Engineering  •  Hands-on vehicle engineering, fabrication, and national collegiate competitions",
       "orgs": [
@@ -139,7 +139,7 @@
       "id": "rso-motorsports-sunseeker-solar-car-project",
       "type": "rso-trio",
       "duration": 12000,
-      "badge": "STUDENT ORGANIZATIONS",
+      "badge": "Student organizations",
       "title": "Sunseeker Solar Car Project",
       "subtitle": "Renewable Energy Racing  •  Hands-on vehicle engineering, fabrication, and national collegiate competitions",
       "orgs": [
@@ -174,7 +174,7 @@
       "id": "rso-aerospace-aiaa-pegasus-chapter",
       "type": "rso-trio",
       "duration": 12000,
-      "badge": "STUDENT ORGANIZATIONS",
+      "badge": "Student organizations",
       "title": "AIAA Pegasus Chapter",
       "subtitle": "Aeronautics & Astronautics  •  Aeronautics, rocketry, small satellite development, and autonomous mobility",
       "orgs": [
@@ -209,7 +209,7 @@
       "id": "rso-aerospace-western-aerospace-launch-initiative",
       "type": "rso-trio",
       "duration": 12000,
-      "badge": "STUDENT ORGANIZATIONS",
+      "badge": "Student organizations",
       "title": "Western Aerospace Launch Initiative (WALI)",
       "subtitle": "CubeSats & High-Altitude Research  •  Aeronautics, rocketry, small satellite development, and autonomous mobility",
       "orgs": [
@@ -244,7 +244,7 @@
       "id": "rso-aerospace-autonomous-vehicles-at-wmu",
       "type": "rso-trio",
       "duration": 12000,
-      "badge": "STUDENT ORGANIZATIONS",
+      "badge": "Student organizations",
       "title": "Autonomous Vehicles at WMU",
       "subtitle": "Connected & Intelligent Mobility  •  Aeronautics, rocketry, small satellite development, and autonomous mobility",
       "orgs": [
@@ -279,7 +279,7 @@
       "id": "rso-mechanical-asme-student-section",
       "type": "rso-trio",
       "duration": 12000,
-      "badge": "STUDENT ORGANIZATIONS",
+      "badge": "Student organizations",
       "title": "ASME Student Section",
       "subtitle": "American Society of Mechanical Engineers  •  Professional engineering societies, robotics, and applied mechanics",
       "orgs": [
@@ -314,7 +314,7 @@
       "id": "rso-mechanical-smash",
       "type": "rso-trio",
       "duration": 12000,
-      "badge": "STUDENT ORGANIZATIONS",
+      "badge": "Student organizations",
       "title": "SMASH (Solid Mechanics & Structures Hub)",
       "subtitle": "Materials & Finite Element Modeling  •  Professional engineering societies, robotics, and applied mechanics",
       "orgs": [
@@ -349,7 +349,7 @@
       "id": "rso-mechanical-bronco-robotics",
       "type": "rso-trio",
       "duration": 12000,
-      "badge": "STUDENT ORGANIZATIONS",
+      "badge": "Student organizations",
       "title": "Bronco Robotics",
       "subtitle": "Mechatronics & Automation  •  Professional engineering societies, robotics, and applied mechanics",
       "orgs": [
@@ -384,7 +384,7 @@
       "id": "lab-alpe",
       "type": "lab-spotlight",
       "duration": 15000,
-      "badge": "FACULTY RESEARCH SPOTLIGHT",
+      "badge": "Faculty research",
       "labName": "Aerospace Laboratory for Plasma Experiments",
       "acronym": "ALPE",
       "director": "Dr. Kristina Lemmer",
@@ -399,10 +399,10 @@
         "Funded by NASA Glenn, AFOSR, Air Force Research Lab & Hallquist Endowment"
       ],
       "tags": [
-        "ELECTRIC PROPULSION",
-        "PLASMA DIAGNOSTICS",
-        "HALL THRUSTERS",
-        "SPACE ENVIRONMENT"
+        "Electric propulsion",
+        "Plasma diagnostics",
+        "Hall thrusters",
+        "Space environment"
       ],
       "sponsors": [
         "NASA Glenn & Marshall",
@@ -420,20 +420,20 @@
           "label": "Years Plasma Thruster Innovation"
         }
       ],
-      "overlayTag": "HIGH-VACUUM SPACE SIMULATION"
+      "overlayTag": "High-vacuum space simulation"
     },
     {
       "id": "lab-applied-aero",
       "type": "lab-spotlight",
       "duration": 14000,
-      "badge": "RESEARCH LABORATORY",
+      "badge": "Research laboratory",
       "labName": "Applied Aerodynamics Laboratory",
       "acronym": "AERO",
       "director": "Dr. Tianshu Liu",
       "directorTitle": "Director  •  Applied Aerodynamics",
       "room": "Floyd Hall Wind Tunnel Wing",
       "image": "images/original5.jpg",
-      "overlayTag": "SUPERSONIC & SUBSONIC WIND TUNNELS",
+      "overlayTag": "Supersonic and subsonic wind tunnels",
       "highlights": [
         "Advanced design Mach 1.5–3.0 supersonic and subsonic wind tunnels",
         "Small gas turbine engine test cell and acoustic flow diagnostic systems",
@@ -461,14 +461,14 @@
       "id": "lab-autolab-cavids",
       "type": "lab-spotlight",
       "duration": 14000,
-      "badge": "RESEARCH LABORATORY",
+      "badge": "Research laboratory",
       "labName": "Automotive Lab & CAViDS",
       "acronym": "CAViDS",
       "director": "Dr. Claudia Fajardo",
       "directorTitle": "Director  •  Automotive Lab & CAViDS",
       "room": "Floyd Hall Automotive Research Wing",
       "image": "images/labs/ecocar-team.jpg",
-      "overlayTag": "POWERTRAIN, EcoCAR & AUTONOMY",
+      "overlayTag": "Powertrain, EcoCAR and autonomy",
       "highlights": [
         "Center for Advanced Vehicle Design and Simulation (CAViDS)",
         "Single-cylinder optical research engine with pulsed Nd:YAG laser imaging",
@@ -496,7 +496,7 @@
       "id": "senior-design-countdown",
       "type": "event-countdown",
       "duration": 15000,
-      "badge": "CAPSTONE SPOTLIGHT",
+      "badge": "Senior design",
       "title": "Senior Engineering Design Conference",
       "targetDate": "2026-12-08T09:00:00",
       "location": "Floyd Hall Atrium & Presentation Auditoriums",
@@ -531,8 +531,8 @@
       "id": "careers-partnerships",
       "type": "split-overview",
       "duration": 15000,
-      "badge": "CAREER PATHWAYS & CO-OPS",
-      "college": "COLLEGE OF ENGINEERING & APPLIED SCIENCES",
+      "badge": "Careers and co-ops",
+      "college": "College of Engineering and Applied Sciences",
       "title": "Engineering Careers & Industry Co-ops",
       "subtitle": "Elson S. Floyd Hall • Engineering Career Network",
       "summary": "WMU Mechanical & Aerospace Engineering graduates are recruited by premier aerospace, automotive, defense, and automation companies nationwide. Students gain hands-on experience through paid co-ops, internships, and corporate-sponsored capstones.",
@@ -584,11 +584,11 @@
       "id": "announcement-1",
       "type": "announcements",
       "duration": 12000,
-      "badge": "DEPARTMENT NOTICE BOARD",
+      "badge": "Department notices",
       "title": "Department Notices & Advising Information",
       "items": [
         {
-          "category": "ACADEMIC ADVISING",
+          "category": "Academic advising",
           "badgeClass": "badge-gold",
           "title": "Accelerated Graduate Degree Program (AGDP)",
           "desc": "Qualifying undergraduate students can earn both a B.S. and an M.S. in Mechanical or Aerospace Engineering in 5 years. Schedule an advising session in Floyd Hall Room E-102.",
@@ -600,7 +600,7 @@
             "Aerospace & Mechanical Engineering graduate thesis tracks",
             "Dedicated faculty advising in Floyd Hall Room E-102"
           ],
-          "metaHighlight": "ELIGIBILITY: GPA 3.25+ • 12 Grad Credits Count Double"
+          "metaHighlight": "Eligibility: GPA 3.25+ • 12 Grad Credits Count Double"
         }
       ]
     },
@@ -608,11 +608,11 @@
       "id": "announcement-2",
       "type": "announcements",
       "duration": 12000,
-      "badge": "DEPARTMENT NOTICE BOARD",
+      "badge": "Department notices",
       "title": "Department Notices & Advising Information",
       "items": [
         {
-          "category": "RESEARCH POSITIONS",
+          "category": "Research positions",
           "badgeClass": "badge-slate",
           "title": "Undergraduate Research Assistantships",
           "desc": "Research positions are available in the Plasma Propulsion Lab (ALPE), Autonomous Vehicles Lab (EEAV), and Aerodynamics Lab. Contact lab directors directly for application details.",
@@ -624,7 +624,7 @@
             "Co-author academic conference papers and journal publications",
             "Apply directly with CV & unofficial transcript to lab directors"
           ],
-          "metaHighlight": "FUNDING: Paid NASA, AFRL & Industry Research Assistantships"
+          "metaHighlight": "Funding: paid NASA, AFRL & Industry Research Assistantships"
         }
       ]
     },
@@ -632,11 +632,11 @@
       "id": "announcement-3",
       "type": "announcements",
       "duration": 12000,
-      "badge": "DEPARTMENT NOTICE BOARD",
+      "badge": "Department notices",
       "title": "Department Notices & Advising Information",
       "items": [
         {
-          "category": "FACILITIES & SUPPORT",
+          "category": "Facilities and support",
           "badgeClass": "badge-brown",
           "title": "CAE Computer Center & Tutoring",
           "desc": "The Floyd Hall Computer Aided Engineering Center is open 24/7 with valid Bronco Card access. Walk-in engineering tutoring is available Monday through Thursday in the student study lounge.",
@@ -648,7 +648,7 @@
             "High-speed 3D printing and rapid prototyping resources",
             "Remote workstation access available via WMU Virtual Lab (VCL)"
           ],
-          "metaHighlight": "ACCESS: 24/7 with Bronco Card • Free Peer Tutoring"
+          "metaHighlight": "Open 24/7 with a Bronco Card • Free Peer Tutoring"
         }
       ]
     },
@@ -656,8 +656,8 @@
       "id": "wayfinding-directory",
       "type": "wayfinding",
       "duration": 15000,
-      "badge": "DEPARTMENT DIRECTORY",
-      "title": "Department Office & Digital Gateway",
+      "badge": "Department directory",
+      "title": "Department Office",
       "chair": "Dr. Peter Gustafson, Department Chair (Office: F-234)",
       "office": "Main Department Office: Floyd Hall, Room F-234",
       "phone": "(269) 276-3420",
@@ -699,7 +699,7 @@
       "id": "wayfinding-facilities",
       "type": "wayfinding",
       "duration": 14000,
-      "badge": "FACILITIES DIRECTORY",
+      "badge": "Facilities directory",
       "title": "Floyd Hall Labs, Bays & Student Spaces",
       "chair": "Dr. Peter Gustafson, Department Chair (Office: F-234)",
       "office": "Main Department Office: Floyd Hall, Room F-234",
