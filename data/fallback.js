@@ -350,11 +350,11 @@ window.DEFAULT_SLIDES_DATA = {
       "acronym": "ALPE",
       "director": "Dr. Kristina Lemmer",
       "directorTitle": "Professor of MAE • Hallquist Endowed Professor",
-      "room": "Floyd Hall, Parkview Campus",
+      "room": "Floyd Hall G-109",
       "image": "images/labs/alpe-lemmer.jpg",
       "highlights": [
         "Advanced space electric propulsion research and plasma diagnostics",
-        "Vacuum chambers that simulate the space environment",
+        "Large vacuum chamber 1.5 m long and 1 m in diameter, plus a smaller chamber",
         "Hall effect thruster research",
         "Founded by Dr. Lemmer after she joined WMU in 2012",
         "Funded by AFOSR, NSF, AFRL, NASA and the Michigan Space Grant Consortium"
@@ -549,11 +549,11 @@ window.DEFAULT_SLIDES_DATA = {
           "bullets": [
             "Bachelor's plus master's degree with one additional year",
             "Double-count up to 12 graduate credits (9 for aerospace)",
+            "Finish the bachelor's at 3.25 or higher to keep the shared credits",
             "Aerospace M.S.: the AGDP pathway does not require the GRE",
-            "Mechanical Engineering (M.S.E.) and Aerospace Engineering (M.S.)",
-            "Ask CEAS Advising in Room E-102 about eligibility"
+            "Apply with a 3.5 GPA at WMU and 80 to 96 credit hours completed"
           ],
-          "metaHighlight": "Eligibility: ask CEAS Advising • Up to 12 credits count twice"
+          "metaHighlight": "Eligibility: 3.5 GPA at WMU and 80 to 96 credit hours"
         }
       ]
     },
@@ -614,7 +614,7 @@ window.DEFAULT_SLIDES_DATA = {
       "chair": "Dr. Peter Gustafson, Department Chair (Office: F-234)",
       "office": "Main Department Office: Floyd Hall, Room F-234",
       "phone": "(269) 276-3420",
-      "hours": "",
+      "hours": "Monday to Friday, 8 a.m. to 5 p.m.",
       "rooms": [],
       "qrUrl": "https://wmich.edu/mechanical-aerospace",
       "qrLabel": "Scan for Department Information",
@@ -656,7 +656,7 @@ window.DEFAULT_SLIDES_DATA = {
       "chair": "Dr. Peter Gustafson, Department Chair (Office: F-234)",
       "office": "Main Department Office: Floyd Hall, Room F-234",
       "phone": "(269) 276-3420",
-      "hours": "",
+      "hours": "Monday to Friday, 8 a.m. to 5 p.m.",
       "rooms": [
         {
           "label": "MAE Department Main Office",
@@ -695,8 +695,8 @@ window.DEFAULT_SLIDES_DATA = {
           "room": "C-222"
         },
         {
-          "label": "CAE Center Service Room",
-          "room": "C-225"
+          "label": "Plasma Experiments Lab (ALPE)",
+          "room": "G-109"
         }
       ],
       "qrUrl": "",
