@@ -141,6 +141,11 @@ jobs:
           git config user.email mae-news-bot@users.noreply.github.com
           news_changed=false
           if ! git diff --quiet -- data/news.json; then news_changed=true; fi
+          # A deploy that fails is not retried by later runs whose news is unchanged,
+          # which leaves the public site stale and the freshness check failing.
+          # Deploy as well whenever the public feed differs from the validated one.
+          public_sha=$(curl -fsS --max-time 20 "https://airbreak404.github.io/department-display/data/news.json?t=$(date +%s)" | sha256sum | cut -d' ' -f1)
+          if [ "$public_sha" != "$(sha256sum data/news.json | cut -d' ' -f1)" ]; then news_changed=true; fi
           echo "news_changed=$news_changed" >> "$GITHUB_OUTPUT"
           git add -- data/news.json data/news-health.json scripts/news-scraper/state.json
           if ! git diff --cached --quiet; then
