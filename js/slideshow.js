@@ -625,7 +625,7 @@ class SlideshowEngine {
               <div class="lab-director-box animate-in delay-2" style="margin-bottom: 14px;">
                 <div class="lab-director-name">${slide.chair}</div>
                 <div class="lab-director-title">${slide.office} • ${slide.phone}</div>
-                <div class="lab-director-title" style="margin-top: 4px;">Office Hours: ${slide.hours}</div>
+                ${slide.hours ? `<div class="lab-director-title" style="margin-top: 4px;">Office Hours: ${slide.hours}</div>` : ''}
               </div>
               ${contactsHtml ? `<div class="quick-contacts-grid animate-in delay-2">${contactsHtml}</div>` : ''}
             </div>

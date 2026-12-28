@@ -93,10 +93,10 @@ Slide definitions are stored in [`data/slides.json`](data/slides.json) and mirro
 4. **Sunseeker Solar Car Project**: Authentic Sunseeker solar racecar competing at Formula Sun Grand Prix.
 5. **AIAA Pegasus Chapter**: Aerospace rocketry and flight competition division.
 6. **Western Aerospace Launch Initiative (WALI)**: SmallSat/CubeSat flight hardware and OPS-Cube mission.
-7. **Autonomous Vehicles at WMU**: Aurrigo autonomous vehicle and sensor research.
+7. **Bronco Autonomy**: Student autonomous vehicle organization (formerly Autonomous Vehicles at WMU).
 8. **ASME Student Section**: Mechanical engineering professional network and design team.
 9. **SMASH Hub**: Solid Mechanics & Structures Hub student research project center.
-10. **Bronco Robotics**: Student robotics builders in the Floyd Hall maker space.
+10. **Bronco Robotics Club**: VEX U and NHRL robotics teams, Floyd Hall F-208.
 11. **ALPE Research Facility**: Space propulsion and vacuum plasma research lab.
 12. **Applied Aerodynamics Wind Tunnel**: Floyd Hall wind tunnel car testing model with faculty/students.
 13. **Automotive CAViDS Center**: Autonomous and vehicle dynamics testing laboratory.
