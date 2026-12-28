@@ -41,7 +41,7 @@ class SlideshowEngine {
       this.isPaused = true;
       const statusText = document.getElementById('statusText');
       const statusDot = document.getElementById('statusDot');
-      if (statusText) statusText.textContent = 'PAUSED';
+      if (statusText) statusText.textContent = 'Paused';
       if (statusDot) statusDot.classList.add('paused');
     }
 
@@ -189,15 +189,14 @@ class SlideshowEngine {
     const programsHtml = (slide.programs || []).map((p, i) => `
       <div class="program-chip animate-in delay-${i + 2}">
         <span class="program-chip-name">${p.name}</span>
-        <span class="program-chip-note"><span class="text-gold">✦</span> ${p.note}</span>
+        <span class="program-chip-note">${p.note}</span>
       </div>
     `).join('');
 
     const tags = slide.facilities || slide.coopFeatures || [];
     const tagsHtml = tags.length ? `
       <div class="overview-facilities-bar">
-        <span class="facilities-label">KEY STRENGTHS:</span>
-        ${tags.map(t => `<span class="overview-tag-item"><span class="text-gold">✦</span> ${t}</span>`).join('')}
+        ${tags.map(t => `<span class="overview-tag-item">${t}</span>`).join('')}
       </div>
     ` : '';
 
@@ -206,10 +205,10 @@ class SlideshowEngine {
         <div class="overview-split-grid">
           <div class="overview-info-card animate-in">
             <div class="overview-info-top">
-              <div class="badge-pill">${slide.badge || 'DEPARTMENT OVERVIEW'}</div>
-              <div class="overview-college-tag">${slide.college || 'COLLEGE OF ENGINEERING & APPLIED SCIENCES'}</div>
+              <div class="badge-pill">${slide.badge || 'Department overview'}</div>
+              <div class="overview-college-tag">${slide.college || 'College of Engineering and Applied Sciences'}</div>
               <h1 class="overview-title">${slide.title}</h1>
-              <div class="overview-location">📍 ${slide.subtitle}</div>
+              <div class="overview-location">${slide.subtitle}</div>
               <p class="overview-summary">${slide.summary}</p>
               ${metricsHtml ? `<div class="overview-metrics-strip">${metricsHtml}</div>` : ''}
             </div>
@@ -223,9 +222,8 @@ class SlideshowEngine {
           <div class="overview-photo-card animate-in delay-2">
             <div class="overview-photo-wrapper">
               <img src="${slide.image}" alt="WMU MAE Students and Engineering Labs">
-              <div class="overview-photo-overlay-tag">✦ ELSON S. FLOYD HALL • WMU PARKVIEW CAMPUS</div>
             </div>
-            ${slide.caption ? `<div class="overview-photo-caption"><span class="text-gold font-bold">✦</span> ${slide.caption}</div>` : ''}
+            ${slide.caption ? `<div class="overview-photo-caption">${slide.caption}</div>` : ''}
           </div>
         </div>
       </div>
@@ -244,8 +242,8 @@ class SlideshowEngine {
       const isSingle = (slide.orgs || []).length === 1;
       const metaChips = `
         <div class="rso-photo-meta">
-          <div class="rso-photo-meta-row"><span class="rso-meta-label">📍</span> ${org.location}</div>
-          <div class="rso-photo-meta-row"><span class="rso-meta-label">🔗</span> ${org.contact}</div>
+          <div class="rso-photo-meta-row">${org.location}</div>
+          <div class="rso-photo-meta-row">${org.contact}</div>
         </div>`;
       const photoHtml = (isSingle && org.image) ? `
         <div class="rso-photo-frame animate-in delay-${i + 2}">
@@ -269,9 +267,8 @@ class SlideshowEngine {
             ${statsHtml ? `<div class="rso-stats-strip">${statsHtml}</div>` : ''}
             ${org.highlights ? `
             <div class="rso-highlights-box">
-              <div class="rso-highlights-title">KEY HIGHLIGHTS & COMPETITION DIVISIONS</div>
               <ul class="rso-highlights-list">
-                ${org.highlights.map(h => `<li><span class="hl-bullet">✦</span> <span>${h}</span></li>`).join('')}
+                ${org.highlights.map(h => `<li><span>${h}</span></li>`).join('')}
               </ul>
             </div>` : ''}
           </div>
@@ -282,7 +279,7 @@ class SlideshowEngine {
     return `
       <div class="slide-inner">
         <div class="rso-header-block animate-in">
-          <div class="badge-pill">${slide.badge || 'STUDENT ORGANIZATIONS'}</div>
+          <div class="badge-pill">${slide.badge || 'Student organizations'}</div>
           <h1 class="rso-title">${slide.title}</h1>
           <div class="rso-subtitle">${slide.subtitle}</div>
         </div>
@@ -351,7 +348,7 @@ class SlideshowEngine {
 
   templateLabSpotlight(slide) {
     const highlightsHtml = (slide.highlights || []).map(h => `
-      <li><span class="hl-bullet">✦</span> <span>${h}</span></li>
+      <li><span>${h}</span></li>
     `).join('');
     
     const sponsorsHtml = (slide.sponsors || []).map(s => `
@@ -371,10 +368,9 @@ class SlideshowEngine {
         <div class="lab-split-layout">
           <div class="lab-photo-frame animate-in delay-1">
             <img src="${slide.image}" alt="${slide.labName}">
-            <div class="lab-photo-badge">✦ RESEARCH FACILITY SPOTLIGHT</div>
             <div class="lab-photo-overlay">
-              <span class="text-gold mono-telemetry font-bold">📍 ${slide.room}</span>
-              <span class="text-sand text-sm font-bold">${slide.overlayTag || (slide.tags && slide.tags[0]) || 'RESEARCH FACILITY'}</span>
+              <span class="text-gold mono-telemetry font-bold">${slide.room}</span>
+              <span class="text-sand text-sm font-bold">${slide.overlayTag || (slide.tags && slide.tags[0]) || 'Research facility'}</span>
             </div>
           </div>
           <div class="lab-details-panel">
@@ -383,10 +379,9 @@ class SlideshowEngine {
               <div class="lab-director-box animate-in delay-3">
                 <div class="lab-director-name">${slide.director}</div>
                 <div class="lab-director-title">${slide.directorTitle}</div>
-                <div class="lab-director-loc">📍 ${slide.room} • Western Michigan University</div>
+                <div class="lab-director-loc">${slide.room} • Western Michigan University</div>
               </div>
               <div class="lab-highlights-container animate-in delay-4">
-                <div class="lab-section-title">CORE RESEARCH & CAPABILITIES</div>
                 <ul class="lab-highlights-list">
                   ${highlightsHtml}
                 </ul>
@@ -396,7 +391,7 @@ class SlideshowEngine {
               ${statsHtml ? `<div class="lab-stats-strip animate-in delay-4">${statsHtml}</div>` : ''}
               ${sponsorsHtml ? `
               <div class="lab-sponsors-bar animate-in delay-5">
-                <span class="sponsors-label">SPONSORED BY:</span>
+                <span class="sponsors-label">Sponsored by</span>
                 ${sponsorsHtml}
               </div>` : ''}
             </div>
@@ -449,12 +444,12 @@ class SlideshowEngine {
           <div>
             <div class="lab-card-image-box">
               <img src="${lab.image}" alt="${lab.title}">
-              <div class="lab-card-tag">📍 ${lab.facility || 'Floyd Hall'}</div>
+              <div class="lab-card-tag">${lab.facility || 'Floyd Hall'}</div>
             </div>
             <h2 class="team-name" style="margin-bottom: 4px; font-size: 34.5px;">${lab.title}</h2>
             <div class="text-gold font-bold mb-2" style="font-size: 22.5px;">${lab.director}</div>
             <ul class="lab-highlights-list" style="margin-top: 10px; margin-bottom: 0;">
-              ${lab.features.map(f => `<li><span class="hl-bullet">✦</span> <span>${f}</span></li>`).join('')}
+              ${lab.features.map(f => `<li><span>${f}</span></li>`).join('')}
             </ul>
           </div>
           <div>
@@ -518,7 +513,7 @@ class SlideshowEngine {
       const desc = parts.length > 1 ? parts.slice(1).join(':') : h;
       return `
         <div class="cd-hl-card">
-          ${title ? `<div class="cd-hl-badge"><span class="text-gold">✦</span> ${title.trim()}</div>` : ''}
+          ${title ? `<div class="cd-hl-badge">${title.trim()}</div>` : ''}
           <div class="cd-hl-text">${desc.trim()}</div>
         </div>
       `;
@@ -536,25 +531,24 @@ class SlideshowEngine {
               <div class="countdown-timer-box animate-in delay-3" id="countdownTimerContainer">
                 <div class="countdown-block">
                   <div class="countdown-digits" id="cdDays">--</div>
-                  <div class="countdown-label">DAYS</div>
+                  <div class="countdown-label">Days</div>
                 </div>
                 <div class="countdown-block">
                   <div class="countdown-digits" id="cdHours">--</div>
-                  <div class="countdown-label">HOURS</div>
+                  <div class="countdown-label">Hours</div>
                 </div>
                 <div class="countdown-block">
                   <div class="countdown-digits" id="cdMinutes">--</div>
-                  <div class="countdown-label">MINUTES</div>
+                  <div class="countdown-label">Minutes</div>
                 </div>
                 <div class="countdown-block">
                   <div class="countdown-digits" id="cdSeconds">--</div>
-                  <div class="countdown-label">SECONDS</div>
+                  <div class="countdown-label">Seconds</div>
                 </div>
               </div>
               ${highlightsHtml ? `<div class="cd-highlights-list animate-in delay-3">${highlightsHtml}</div>` : ''}
             </div>
             <div class="cd-cta-banner animate-in delay-4">
-              <div class="cd-cta-icon">📍</div>
               <div>
                 <div class="cd-cta-loc">${slide.location}</div>
                 <div class="cd-cta-action">${slide.callToAction}</div>
@@ -563,11 +557,6 @@ class SlideshowEngine {
           </div>
           <div class="lab-photo-frame animate-in delay-2" style="height: 100%;">
             <img src="${slide.image}" alt="${slide.title}">
-            <div class="lab-photo-badge">✦ SENIOR CAPSTONE EXPO</div>
-            <div class="lab-photo-overlay">
-              <span class="text-gold font-bold">ANNUAL DESIGN DEMONSTRATION</span>
-              <span class="text-sand font-bold">FLOYD HALL ATRIUM</span>
-            </div>
           </div>
         </div>
       </div>
@@ -577,7 +566,7 @@ class SlideshowEngine {
   templateAnnouncements(slide) {
     const itemsHtml = (slide.items || []).map((item, i) => {
       const bulletsHtml = (item.bullets || []).map(b => `
-        <li><span class="ann-bullet">✓</span> <span>${b}</span></li>
+        <li><span>${b}</span></li>
       `).join('');
 
       return `
@@ -585,9 +574,9 @@ class SlideshowEngine {
           <div>
             <div class="announcement-badge ${item.badgeClass}">${item.category}</div>
             <h2 class="announcement-title">${item.title}</h2>
-            ${item.contact ? `<div class="announcement-contact">📍 ${item.contact}</div>` : ''}
+            ${item.contact ? `<div class="announcement-contact">${item.contact}</div>` : ''}
             <p class="announcement-desc">${item.desc}</p>
-            ${item.metaHighlight ? `<div class="announcement-highlight-pill"><span class="text-gold font-bold">✦</span> ${item.metaHighlight}</div>` : ''}
+            ${item.metaHighlight ? `<div class="announcement-highlight-pill">${item.metaHighlight}</div>` : ''}
             ${bulletsHtml ? `<ul class="announcement-bullets-list">${bulletsHtml}</ul>` : ''}
           </div>
         </div>
@@ -622,7 +611,7 @@ class SlideshowEngine {
 
     const portalFeaturesHtml = (slide.portalFeatures || []).map(pf => `
       <div class="qr-feature-item">
-        <span class="text-gold font-bold">✦</span> <span>${pf}</span>
+        <span>${pf}</span>
       </div>
     `).join('');
 
@@ -642,7 +631,6 @@ class SlideshowEngine {
             </div>
             ${roomsHtml ? `
             <div class="wayfinding-rooms">
-              <div class="rso-highlights-title" style="margin-bottom: 8px;">DEPARTMENT FACILITIES & RESEARCH LABS</div>
               <div class="room-chips-row animate-in delay-3">
                 ${roomsHtml}
               </div>
@@ -650,14 +638,12 @@ class SlideshowEngine {
           </div>
           ${slide.qrUrl ? `
           <div class="qr-panel animate-in delay-3">
-            <div class="qr-top-tag">✦ DEPARTMENT DIGITAL GATEWAY</div>
             <div class="qr-box">
               ${slide.qrDataUrl ? `<img src="${slide.qrDataUrl}" alt="Department Website QR">` : '<span>Visit the department website</span>'}
             </div>
             <div class="text-gold font-bold text-xl mb-1">${slide.qrLabel}</div>
             <div class="text-sand text-base font-mono mb-3">${slide.qrUrl.replace('https://', '')}</div>
             ${portalFeaturesHtml ? `<div class="qr-features-list">${portalFeaturesHtml}</div>` : ''}
-            <div class="badge-pill" style="margin-top: 10px; margin-bottom: 0;">✦ SCAN WITH MOBILE CAMERA ✦</div>
           </div>` : ''}
         </div>
       </div>
@@ -689,7 +675,7 @@ class SlideshowEngine {
 
     // Update Counter
     if (this.counterEl) {
-      this.counterEl.textContent = `SLIDE ${this.currentIndex + 1} OF ${this.slides.length}`;
+      this.counterEl.textContent = `${this.currentIndex + 1} / ${this.slides.length}`;
     }
 
     this.startProgressBar();
