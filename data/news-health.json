@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T09:28:24Z",
+  "checkedAt": "2026-12-30T20:48:07Z",
   "status": "partial",
   "items": 5,
   "classifierStatus": "available",
@@ -88,7 +88,7 @@
     }
   ],
   "inventory": 221,
-  "deferred": 120,
+  "deferred": 122,
   "pendingClassification": 0,
   "pendingRetrieval": 4,
   "unreviewed": 0,
