@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T21:22:10Z",
+  "checkedAt": "2027-01-02T09:16:54Z",
   "status": "partial",
   "items": 5,
   "classifierStatus": "available",
@@ -97,7 +97,7 @@
   "pendingRetrieval": 4,
   "unreviewed": 0,
   "attempted": 80,
-  "parsed": 80,
+  "parsed": 78,
   "articleFailures": 0,
   "feedSha256": "8dd91d89be6d83faadac2f373a276744a3691cbf492728c286038d34dc630f1f",
   "socialCoverage": "not_connected: no authorized account access"
